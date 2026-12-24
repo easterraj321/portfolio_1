@@ -1,0 +1,2403 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Easter Raj — HR Operations &amp; Process Automation Specialist</title>
+  <meta name="description" content="Easter Raj — HR Operations &amp; Process Automation Specialist in Mumbai. 9+ years operational experience, 7 live production Excel VBA + MS Copilot macros at Kotak Neo, Darwinbox &amp; Oracle PeopleSoft HRIS, 96% cycle-time reduction." />
+  <meta property="og:title" content="Easter Raj — HR Operations &amp; Process Automation Specialist" />
+  <meta property="og:description" content="Translating manual HR operational complexity into measurable business velocity — 7 live production VBA macros, 96% cycle-time reduction (24h/mo to 1h/mo), Darwinbox &amp; Oracle PeopleSoft HRIS." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#F4F1E8" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+
+  <style>
+    /* =========================================================================
+       NEO-BRUTALISM DESIGN SYSTEM — "PAPER & LEDGER" (Default Light + Dark)
+       Executive Industrial Brutalism tailored for BFSI HR Ops & Automation
+       ========================================================================= */
+    :root {
+      --bg: #F4F1E8;
+      --bg-elev: #FFFFFF;
+      --bg-card: #FFFFFF;
+      --bg-card-hover: #FFFDF7;
+      --bg-code: #111111;
+      --ink: #111111;
+      --border: #111111;
+      --border-strong: #111111;
+      --border-subtle: #111111;
+      --text: #111111;
+      --text-secondary: #2D2D2A;
+      --text-muted: #52524D;
+      --accent: #C8FF3D;        /* Electric Acid Lime */
+      --accent-yellow: #FFD43B; /* Marigold */
+      --accent-coral: #FF8A5B;  /* Signal Coral */
+      --accent-sky: #70E4FF;    /* Electric Sky */
+      --accent-soft: #E9FFB0;
+      --accent-text-on: #111111;
+      --dot-color: rgba(17, 17, 17, 0.12);
+      --shadow-sm: 3px 3px 0px #111111;
+      --shadow-md: 5px 5px 0px #111111;
+      --shadow-lg: 7px 7px 0px #111111;
+      --shadow-accent: 5px 5px 0px #C8FF3D;
+      --bar-bg: #F4F1E8;
+    }
+
+    [data-theme="dark"] {
+      --bg: #121212;
+      --bg-elev: #1B1B1B;
+      --bg-card: #1F1F1F;
+      --bg-card-hover: #262626;
+      --bg-code: #0A0A0A;
+      --ink: #F4F1E8;
+      --border: #F4F1E8;
+      --border-strong: #F4F1E8;
+      --border-subtle: #3A3A36;
+      --text: #F4F1E8;
+      --text-secondary: #D4D0C5;
+      --text-muted: #A5A196;
+      --accent: #C8FF3D;
+      --accent-yellow: #FFD43B;
+      --accent-coral: #FF8A5B;
+      --accent-sky: #70E4FF;
+      --accent-soft: #263310;
+      --accent-text-on: #111111;
+      --dot-color: rgba(244, 241, 232, 0.1);
+      --shadow-sm: 3px 3px 0px #C8FF3D;
+      --shadow-md: 5px 5px 0px #C8FF3D;
+      --shadow-lg: 7px 7px 0px #C8FF3D;
+      --shadow-accent: 5px 5px 0px #FFD43B;
+      --bar-bg: #121212;
+    }
+
+    * { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      overflow-x: hidden;
+      min-height: 100vh;
+      background-image: radial-gradient(var(--dot-color) 1.35px, transparent 1.35px);
+      background-size: 22px 22px;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Space Grotesk', 'Inter', sans-serif;
+    }
+
+    .font-mono-tech {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    /* Core Neo-Brutalist Surfaces */
+    .surface-card {
+      background: var(--bg-card);
+      border: 2.5px solid var(--border);
+      box-shadow: var(--shadow-md);
+      border-radius: 6px !important;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
+    }
+
+    .surface-card-interactive:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: var(--shadow-lg);
+      background: var(--bg-card-hover);
+    }
+
+    .surface-card-interactive:active {
+      transform: translate(2px, 2px);
+      box-shadow: 2px 2px 0px var(--border);
+    }
+
+    .brutal-btn {
+      border: 2.5px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      border-radius: 6px !important;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+    .brutal-btn:hover {
+      transform: translate(-1.5px, -1.5px);
+      box-shadow: var(--shadow-md);
+    }
+    .brutal-btn:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0px var(--border);
+    }
+
+    .glass-bar {
+      background: var(--bar-bg);
+      border-bottom: 2.5px solid var(--border);
+    }
+
+    .text-accent { color: var(--accent); }
+    [data-theme="light"] .text-accent-ink { color: #111111; }
+    [data-theme="dark"] .text-accent-ink { color: #C8FF3D; }
+
+    .bg-accent {
+      background-color: var(--accent);
+      color: var(--accent-text-on);
+      border: 2px solid #111111;
+    }
+    .bg-yellow-nb {
+      background-color: var(--accent-yellow);
+      color: #111111;
+      border: 2px solid #111111;
+    }
+    .bg-coral-nb {
+      background-color: var(--accent-coral);
+      color: #111111;
+      border: 2px solid #111111;
+    }
+    .bg-sky-nb {
+      background-color: var(--accent-sky);
+      color: #111111;
+      border: 2px solid #111111;
+    }
+    .bg-accent-soft {
+      background-color: var(--accent-soft);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+    }
+
+    .border-accent { border-color: var(--border); }
+    .text-secondary { color: var(--text-secondary); }
+    .text-muted { color: var(--text-muted); }
+
+    .nav-link {
+      border: 2px solid transparent;
+      border-radius: 6px;
+    }
+    .nav-link:hover {
+      border-color: var(--border);
+      background: var(--bg-elev);
+    }
+    .nav-link.nav-active {
+      background-color: var(--accent);
+      color: #111111 !important;
+      border: 2px solid #111111;
+      box-shadow: 2px 2px 0px #111111;
+      font-weight: 700;
+    }
+
+    /* Pipeline animated pulse */
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -28; }
+    }
+    .pipe-line {
+      stroke-dasharray: 6 6;
+      animation: dashFlow 1.4s linear infinite;
+    }
+    .pipe-line-fast {
+      stroke-dasharray: 8 5;
+      animation: dashFlow 0.45s linear infinite;
+    }
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+    }
+    .live-dot {
+      animation: pulseDot 1.8s ease-in-out infinite;
+    }
+
+    body.paused-motion *,
+    body.paused-motion *::before,
+    body.paused-motion *::after {
+      animation-play-state: paused !important;
+      transition-duration: 0.01ms !important;
+    }
+
+    /* Neo-Brutalist Range Slider */
+    input[type="range"].ops-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 10px;
+      border-radius: 3px;
+      background: var(--bg);
+      border: 2px solid var(--border);
+      outline: none;
+    }
+    input[type="range"].ops-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 4px;
+      background: var(--accent);
+      border: 2.5px solid #111111;
+      cursor: pointer;
+      box-shadow: 2px 2px 0px #111111;
+    }
+    input[type="range"].ops-slider::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 4px;
+      background: var(--accent);
+      border: 2.5px solid #111111;
+      cursor: pointer;
+    }
+
+    /* Pipeline Nodes */
+    .pipeline-node {
+      background: var(--bg-elev);
+      border: 2px solid var(--border);
+      border-radius: 6px;
+      box-shadow: 3px 3px 0px var(--border);
+      transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.1s ease;
+    }
+    .pipeline-node:hover {
+      transform: translate(-1.5px, -1.5px);
+      box-shadow: 5px 5px 0px var(--border);
+    }
+    .pipeline-node.active-node {
+      background: var(--accent);
+      color: #111111 !important;
+      border: 2.5px solid #111111;
+      box-shadow: 4px 4px 0px #111111;
+    }
+    .pipeline-node.active-node * {
+      color: #111111 !important;
+    }
+
+    .discipline-card.lens-highlighted {
+      background: var(--accent-soft);
+      transform: translate(-2px, -2px);
+      box-shadow: var(--shadow-lg);
+    }
+    .discipline-card.lens-dimmed {
+      opacity: 0.45;
+    }
+
+    .cmd-item.cmd-selected {
+      background-color: var(--accent);
+      color: #111111 !important;
+      border: 2px solid #111111;
+      font-weight: 700;
+    }
+
+    #printCvSheet { display: none; }
+    @media print {
+      body > *:not(#printCvSheet) { display: none !important; }
+      body {
+        background: #ffffff !important;
+        background-image: none !important;
+        color: #111111 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+      #printCvSheet {
+        display: block !important;
+        color: #111111 !important;
+        background: #ffffff !important;
+        padding: 24px 32px !important;
+        font-family: 'Inter', Arial, sans-serif !important;
+        font-size: 11px !important;
+        line-height: 1.45 !important;
+      }
+    }
+
+    ::-webkit-scrollbar { width: 10px; height: 10px; }
+    ::-webkit-scrollbar-track { background: var(--bg); border-left: 2px solid var(--border); }
+    ::-webkit-scrollbar-thumb { background: var(--border); }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#C8FF3D] selection:text-[#111111]">
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="fixed top-0 left-0 right-0 h-[5px] z-50 bg-transparent pointer-events-none">
+    <div id="scrollProgressBar" class="h-full transition-all duration-75" style="width: 0%; background: #111111; border-right: 4px solid #C8FF3D;"></div>
+  </div>
+
+  <!-- Sticky Header + Telemetry Strip -->
+  <header class="sticky top-0 z-40 glass-bar">
+    <!-- Bold Industrial Telemetry Strip -->
+    <div class="border-b-2" style="border-color: var(--border); background: #111111; color: #F4F1E8;">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-between text-[11px] font-mono-tech">
+        <div class="flex items-center gap-2.5 truncate">
+          <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-[#C8FF3D] text-[#111111] font-extrabold">
+            <span class="w-1.5 h-1.5 rounded-full bg-[#111111] live-dot"></span>
+            LIVE
+          </span>
+          <span class="truncate font-semibold">Easter Raj / HR Operations &amp; Automation</span>
+          <span class="hidden md:inline opacity-40">//</span>
+          <span class="hidden md:inline text-neutral-300">Throughput: <strong id="telemetryThroughput" class="text-[#C8FF3D]">23.1h saved/mo</strong></span>
+        </div>
+        <div class="flex items-center gap-3 shrink-0">
+          <span id="telemetrySection" class="hidden sm:inline text-neutral-300 font-semibold">00 — Overview</span>
+          <span id="telemetryScroll" class="px-2 py-0.5 rounded bg-[#FFD43B] text-[#111111] font-extrabold">000 / 100</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Nav Bar -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0 group">
+        <span class="w-10 h-10 bg-accent brutal-btn flex items-center justify-center font-mono-tech font-extrabold text-sm tracking-tight">ER</span>
+        <div class="leading-tight">
+          <div class="font-display font-bold text-base tracking-tight">EASTER RAJ</div>
+          <div class="text-[10px] font-mono-tech text-muted hidden sm:block font-semibold">HR OPS · VBA · HRIS</div>
+        </div>
+      </a>
+
+      <nav aria-label="Primary" class="hidden lg:flex items-center gap-1 font-mono-tech text-xs font-semibold">
+        <a href="#work" data-nav-id="work" class="nav-link px-3 py-2 text-secondary transition-colors">01 · Work</a>
+        <a href="#macros" data-nav-id="macros" class="nav-link px-3 py-2 text-secondary transition-colors">02 · 7 Macros</a>
+        <a href="#about" data-nav-id="about" class="nav-link px-3 py-2 text-secondary transition-colors">03 · About</a>
+        <a href="#notes" data-nav-id="notes" class="nav-link px-3 py-2 text-secondary transition-colors">04 · Field Notes</a>
+        <a href="#contact" data-nav-id="contact" class="nav-link px-3 py-2 text-secondary transition-colors">05 · Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="openCmdBtn" type="button" class="hidden sm:inline-flex items-center gap-2 px-2.5 py-1.5 brutal-btn text-xs font-mono-tech font-bold" style="background: var(--bg-elev);" title="Open Quick Command Palette (Ctrl+K / ⌘K)">
+          <i data-lucide="search" class="w-3.5 h-3.5"></i>
+          <span class="hidden xl:inline">Jump</span>
+          <kbd class="px-1.5 py-0.5 text-[10px] bg-yellow-nb rounded">⌘K</kbd>
+        </button>
+
+        <button id="headerCvBtn" type="button" class="hidden md:inline-flex items-center gap-1.5 px-3.5 py-1.5 brutal-btn bg-accent font-mono-tech font-extrabold text-xs">
+          <i data-lucide="file-text" class="w-3.5 h-3.5"></i>
+          <span class="uppercase">CV / Resume</span>
+        </button>
+
+        <button id="themeToggleBtn" type="button" class="inline-flex items-center justify-center w-9 h-9 brutal-btn" style="background: var(--bg-elev);" aria-label="Toggle light or dark mode" title="Toggle Neo-Brutalist Light / Dark mode">
+          <i id="themeIcon" data-lucide="moon" class="w-4 h-4"></i>
+        </button>
+
+        <button id="mobileMenuBtn" type="button" class="lg:hidden inline-flex items-center justify-center w-9 h-9 brutal-btn" style="background: var(--bg-elev);" aria-label="Toggle menu">
+          <i data-lucide="menu" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t-2 px-4 py-3 space-y-1.5 font-mono-tech text-xs font-bold" style="border-color: var(--border); background: var(--bg-elev);">
+      <a href="#work" class="mobile-nav-link block px-3 py-2.5 rounded border-2 border-transparent hover:border-current">01 · Selected Work</a>
+      <a href="#macros" class="mobile-nav-link block px-3 py-2.5 rounded border-2 border-transparent hover:border-current">02 · 7 Production Macros</a>
+      <a href="#about" class="mobile-nav-link block px-3 py-2.5 rounded border-2 border-transparent hover:border-current">03 · About &amp; Stack</a>
+      <a href="#notes" class="mobile-nav-link block px-3 py-2.5 rounded border-2 border-transparent hover:border-current">04 · Field Notes</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded border-2 border-transparent hover:border-current">05 · Contact &amp; CV</a>
+      <div class="pt-2 flex gap-2">
+        <button id="mobileCvBtn" type="button" class="flex-1 py-2.5 brutal-btn bg-accent text-center">Open ATS CV</button>
+        <button id="mobileCmdBtn" type="button" class="px-3 py-2.5 brutal-btn" style="background: var(--bg-card);">Search ⌘K</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="relative">
+
+    <!-- HERO SECTION -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 sm:pt-14 pb-16">
+      <div class="flex flex-wrap items-center gap-2.5 mb-6">
+        <span class="inline-flex items-center gap-2 px-3 py-1 text-[11px] font-mono-tech font-extrabold bg-yellow-nb" style="box-shadow: 3px 3px 0px #111111; border-radius: 4px;">
+          <span class="w-2 h-2 rounded-full bg-[#111111]"></span>
+          EASTER RAJ · MUMBAI, MAHARASHTRA
+        </span>
+        <span class="px-3 py-1 text-[11px] font-mono-tech font-bold border-2" style="border-color: var(--border); background: var(--bg-elev); border-radius: 4px;">
+          HR OPERATIONS &amp; PROCESS AUTOMATION SPECIALIST
+        </span>
+      </div>
+
+      <!-- Headline + Lead + Single-Row Aligned CTAs -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-10">
+        <div class="lg:col-span-7">
+          <h1 class="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[0.95] uppercase">
+            OPERATIONS.<br />
+            <span class="inline-block px-3 py-1 mt-2 bg-accent text-[#111111]" style="box-shadow: 5px 5px 0px #111111; border: 3px solid #111111;">IN MOTION.</span>
+          </h1>
+          <p class="mt-6 text-base sm:text-lg text-secondary max-w-2xl leading-relaxed font-medium">
+            I translate manual HR operational complexity into measurable business velocity — engineering <strong class="underline decoration-[3px] decoration-[#C8FF3D] underline-offset-4">Excel VBA + MS Copilot</strong> automations, governing <strong class="underline decoration-[3px] decoration-[#FFD43B] underline-offset-4">Darwinbox &amp; Oracle PeopleSoft HRIS</strong>, and delivering zero-discrepancy employee lifecycle execution across enterprise teams.
+          </p>
+        </div>
+        <div class="lg:col-span-5 flex flex-wrap sm:flex-nowrap lg:justify-end gap-3">
+          <a href="#sandbox" class="inline-flex items-center justify-center gap-1.5 px-4 py-3 brutal-btn bg-accent font-mono-tech font-extrabold text-xs sm:text-sm whitespace-nowrap">
+            <i data-lucide="terminal" class="w-4 h-4"></i>
+            <span>Try M.01 Live</span>
+          </a>
+          <button id="heroCvBtn" type="button" class="inline-flex items-center justify-center gap-1.5 px-4 py-3 brutal-btn bg-yellow-nb font-mono-tech font-extrabold text-xs sm:text-sm whitespace-nowrap">
+            <i data-lucide="file-down" class="w-4 h-4"></i>
+            <span>Resume (DOC / PDF)</span>
+          </button>
+          <a href="#contact" class="inline-flex items-center justify-center gap-1.5 px-4 py-3 brutal-btn font-mono-tech font-extrabold text-xs sm:text-sm whitespace-nowrap" style="background: var(--bg-elev);">
+            <i data-lucide="message-square" class="w-4 h-4"></i>
+            <span>Contact</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- FULL-WIDTH INTERACTIVE HR AUTOMATION PIPELINE SIMULATOR -->
+      <div class="surface-card overflow-hidden mb-8">
+        <div class="px-4 sm:px-6 py-3.5 border-b-2 flex flex-wrap items-center justify-between gap-3" style="border-color: var(--border); background: var(--bg-elev);">
+          <div class="flex items-center gap-2.5 font-mono-tech text-xs">
+            <span class="px-2 py-0.5 bg-sky-nb font-extrabold rounded">01</span>
+            <span class="font-extrabold uppercase tracking-tight">Raw HR Inputs → Automated at Scale</span>
+            <span class="hidden sm:inline text-muted">· Click any node to inspect</span>
+          </div>
+          <div class="flex items-center gap-2.5 font-mono-tech text-xs">
+            <span id="simClock" class="px-2.5 py-1 border-2 font-bold rounded" style="border-color: var(--border); background: var(--bg);">T+07.5s · 24h/mo → 1h/mo</span>
+            <button id="runSimBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 brutal-btn bg-accent font-extrabold text-xs">
+              <i data-lucide="play" class="w-3.5 h-3.5"></i>
+              <span id="runSimLabel">Run Pipeline</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="p-4 sm:p-6">
+          <div class="grid grid-cols-1 lg:grid-cols-11 gap-4 items-center">
+            <div class="lg:col-span-3 space-y-3">
+              <div class="text-[11px] font-mono-tech font-extrabold uppercase tracking-wider text-muted px-1">Input Streams (3)</div>
+              <button type="button" data-node="SRC.01" class="pipeline-node active-node w-full text-left p-3.5 flex items-center justify-between gap-2">
+                <div>
+                  <div class="text-[10px] font-mono-tech font-extrabold">SRC.01 · XLSX</div>
+                  <div class="font-display font-bold text-sm mt-0.5">Offer Master</div>
+                </div>
+                <i data-lucide="file-spreadsheet" class="w-4 h-4 shrink-0"></i>
+              </button>
+              <button type="button" data-node="SRC.02" class="pipeline-node w-full text-left p-3.5 flex items-center justify-between gap-2">
+                <div>
+                  <div class="text-[10px] font-mono-tech font-extrabold text-muted">SRC.02 · RAW</div>
+                  <div class="font-display font-bold text-sm mt-0.5">Attendance Logs</div>
+                </div>
+                <i data-lucide="clock" class="w-4 h-4 shrink-0"></i>
+              </button>
+              <button type="button" data-node="SRC.03" class="pipeline-node w-full text-left p-3.5 flex items-center justify-between gap-2">
+                <div>
+                  <div class="text-[10px] font-mono-tech font-extrabold text-muted">SRC.03 · HRIS</div>
+                  <div class="font-display font-bold text-sm mt-0.5">Darwinbox &amp; PeopleSoft</div>
+                </div>
+                <i data-lucide="database" class="w-4 h-4 shrink-0"></i>
+              </button>
+            </div>
+
+            <div class="hidden lg:flex lg:col-span-1 justify-center">
+              <svg viewBox="0 0 64 180" class="w-full h-44 overflow-visible" aria-hidden="true">
+                <path d="M 0 30 C 32 30, 32 90, 64 90" fill="none" stroke="currentColor" stroke-width="2.5" class="pipe-line" />
+                <path d="M 0 90 L 64 90" fill="none" stroke="currentColor" stroke-width="2.5" class="pipe-line" />
+                <path d="M 0 150 C 32 150, 32 90, 64 90" fill="none" stroke="currentColor" stroke-width="2.5" class="pipe-line" />
+              </svg>
+            </div>
+
+            <div class="lg:col-span-3">
+              <div class="text-[11px] font-mono-tech font-extrabold uppercase tracking-wider text-muted px-1 mb-3 lg:text-center">Core Transform</div>
+              <button type="button" data-node="ENG.00" class="pipeline-node w-full text-left lg:text-center p-5 relative overflow-hidden">
+                <div class="inline-flex items-center justify-center w-12 h-12 bg-yellow-nb rounded mb-3" style="box-shadow: 3px 3px 0px #111111;">
+                  <i data-lucide="cpu" class="w-6 h-6"></i>
+                </div>
+                <div class="text-[11px] font-mono-tech font-extrabold">ENGINE · CORE</div>
+                <div class="font-display text-lg font-bold mt-1">VBA + MS Copilot Engine</div>
+                <div class="text-xs font-medium mt-1">7 Production Macros · 96% Faster</div>
+                <div class="mt-3 pt-3 border-t-2 flex items-center justify-between lg:justify-center gap-3 text-[11px] font-mono-tech font-bold" style="border-color: var(--border);">
+                  <span>UAT → Live: 15d</span>
+                  <span>//</span>
+                  <span>0 Errors</span>
+                </div>
+              </button>
+            </div>
+
+            <div class="hidden lg:flex lg:col-span-1 justify-center">
+              <svg viewBox="0 0 64 180" class="w-full h-44 overflow-visible" aria-hidden="true">
+                <path d="M 0 90 C 32 90, 32 30, 64 30" fill="none" stroke="currentColor" stroke-width="2.5" class="pipe-line" />
+                <path d="M 0 90 L 64 90" fill="none" stroke="currentColor" stroke-width="2.5" class="pipe-line" />
+                <path d="M 0 90 C 32 90, 32 150, 64 150" fill="none" stroke="currentColor" stroke-width="2.5" class="pipe-line" />
+              </svg>
+            </div>
+
+            <div class="lg:col-span-3 space-y-3">
+              <div class="text-[11px] font-mono-tech font-extrabold uppercase tracking-wider text-muted px-1">Automated Outputs (3)</div>
+              <button type="button" data-node="DST.01" class="pipeline-node w-full text-left p-3.5 flex items-center justify-between gap-2">
+                <div>
+                  <div class="text-[10px] font-mono-tech font-extrabold text-muted">DST.01 · 5 CSV + 4 XLSX</div>
+                  <div class="font-display font-bold text-sm mt-0.5">9-File Activation Pack</div>
+                </div>
+                <i data-lucide="folder-check" class="w-4 h-4 shrink-0"></i>
+              </button>
+              <button type="button" data-node="DST.02" class="pipeline-node w-full text-left p-3.5 flex items-center justify-between gap-2">
+                <div>
+                  <div class="text-[10px] font-mono-tech font-extrabold text-muted">DST.02 · TO / CC</div>
+                  <div class="font-display font-bold text-sm mt-0.5">Dynamic Outlook Drafts</div>
+                </div>
+                <i data-lucide="mail-check" class="w-4 h-4 shrink-0"></i>
+              </button>
+              <button type="button" data-node="DST.03" class="pipeline-node w-full text-left p-3.5 flex items-center justify-between gap-2">
+                <div>
+                  <div class="text-[10px] font-mono-tech font-extrabold text-muted">DST.03 · LIVE</div>
+                  <div class="font-display font-bold text-sm mt-0.5">Executive MIS &amp; Audits</div>
+                </div>
+                <i data-lucide="bar-chart-3" class="w-4 h-4 shrink-0"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-5 border-t-2 grid grid-cols-1 lg:grid-cols-12 gap-4 items-start" style="border-color: var(--border);">
+            <div class="lg:col-span-7">
+              <span id="nodeInspectorBadge" class="inline-block px-2 py-0.5 text-[11px] font-mono-tech font-extrabold bg-accent rounded">SRC.01 · INPUT STREAM</span>
+              <div id="nodeInspectorTitle" class="font-display text-lg font-bold mt-2">Offer Master &amp; Pre-Offer Data</div>
+              <p id="nodeInspectorDesc" class="text-sm text-secondary mt-1 leading-relaxed font-medium">
+                Structured PAN-India pre-offer and joiner master workbooks feeding automated Darwinbox onboarding packs, stakeholder trackers, and activation checks.
+              </p>
+            </div>
+            <div class="lg:col-span-5 p-3.5 font-mono-tech text-[11px] leading-relaxed text-[#F4F1E8]" style="background: var(--bg-code); border: 2.5px solid var(--border); border-radius: 6px; box-shadow: var(--shadow-accent);">
+              <div class="flex items-center justify-between text-[10px] text-neutral-400 mb-1.5 font-bold">
+                <span>EXECUTION LOG</span>
+                <span id="simStatusTag" class="text-[#C8FF3D]">● READY</span>
+              </div>
+              <div id="simLogOutput" class="space-y-1">
+                <div><span class="text-[#C8FF3D]">[00.0s]</span> Loaded 3 HR input streams (XLSX / RAW / HRIS)</div>
+                <div><span class="text-[#70E4FF]">[03.2s]</span> Executed 7 VBA + Copilot validation rules</div>
+                <div><span class="text-[#FFD43B]">[07.5s]</span> Output: 9 files + Outlook drafts · 96% faster</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- COLOR-CODED NEO-BRUTALIST KPI STRIP -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="surface-card p-5" style="background: #C8FF3D; color: #111111;">
+          <div class="font-display text-4xl sm:text-5xl font-bold tracking-tight">9+</div>
+          <div class="text-xs sm:text-sm font-extrabold uppercase mt-2">Years Operational Experience</div>
+          <div class="text-xs font-mono-tech font-semibold mt-1 opacity-85">4.5+ yrs BFSI HR Operations</div>
+        </div>
+        <div class="surface-card p-5" style="background: #FFD43B; color: #111111;">
+          <div class="font-display text-4xl sm:text-5xl font-bold tracking-tight">7</div>
+          <div class="text-xs sm:text-sm font-extrabold uppercase mt-2">Live Production VBA Macros</div>
+          <div class="text-xs font-mono-tech font-semibold mt-1 opacity-85">Deployed at Kotak Neo (Sep–Oct 2026)</div>
+        </div>
+        <div class="surface-card p-5" style="background: #70E4FF; color: #111111;">
+          <div class="font-display text-4xl sm:text-5xl font-bold tracking-tight">96%</div>
+          <div class="text-xs sm:text-sm font-extrabold uppercase mt-2">Cycle-Time Reduction</div>
+          <div class="text-xs font-mono-tech font-semibold mt-1 opacity-85">24h/mo compressed to 1h/mo</div>
+        </div>
+        <div class="surface-card p-5" style="background: #FF8A5B; color: #111111;">
+          <div class="font-display text-4xl sm:text-5xl font-bold tracking-tight">100%</div>
+          <div class="text-xs sm:text-sm font-extrabold uppercase mt-2">Onboarding TAT SLA</div>
+          <div class="text-xs font-mono-tech font-semibold mt-1 opacity-85">Zero audit discrepancies</div>
+        </div>
+      </div>
+
+      <!-- Trusted Inside Brutalist Ticker Strip -->
+      <div class="mt-8 surface-card px-5 py-4 flex flex-wrap items-center justify-between gap-4" style="background: var(--bg-elev);">
+        <span class="px-2.5 py-1 bg-[#111111] text-[#F4F1E8] text-[11px] font-mono-tech font-extrabold uppercase tracking-widest rounded">Trusted Inside</span>
+        <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-display font-bold">
+          <span>Kotak Neo <span class="text-muted font-mono-tech text-xs font-semibold">(Kotak Securities)</span></span>
+          <span class="font-mono-tech text-muted">/</span>
+          <span>ICICI Bank</span>
+          <span class="font-mono-tech text-muted">/</span>
+          <span>Aadya Habitat LLP</span>
+          <span class="font-mono-tech text-muted">/</span>
+          <span>Zipgrid</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 01 — SELECTED WORK & CAREER ARCHITECTURE -->
+    <section id="work" class="scroll-mt-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t-2" style="border-color: var(--border);">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="inline-block px-2.5 py-0.5 text-xs font-mono-tech font-extrabold bg-accent rounded mb-3">01 · CAREER ARCHITECTURE</span>
+          <h2 class="text-3xl sm:text-5xl font-bold tracking-tight uppercase">COMPLEXITY. RESOLVED.</h2>
+          <p class="text-secondary mt-2 max-w-xl font-medium">Four environments. One operational method — from multi-site statutory compliance to high-volume BFSI HR operations and enterprise process automation.</p>
+        </div>
+        <div class="font-mono-tech text-xs font-extrabold px-3.5 py-2 surface-card self-start md:self-auto" style="box-shadow: var(--shadow-sm);">
+          2017 → 2026 · 9+ YEARS PROGRESSION
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div id="roleTabs" class="lg:col-span-4 space-y-3" role="tablist" aria-label="Career roles"></div>
+        <div id="roleDetailPanel" class="lg:col-span-8 surface-card p-6 sm:p-8"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 02 — 7 PRODUCTION MACROS + LIVE M.01 SANDBOX + ROI CHART -->
+    <section id="macros" class="scroll-mt-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t-2" style="border-color: var(--border);">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div>
+          <span class="inline-block px-2.5 py-0.5 text-xs font-mono-tech font-extrabold bg-yellow-nb rounded mb-3">02 · AUTOMATION SYSTEMS</span>
+          <h2 class="text-3xl sm:text-5xl font-bold tracking-tight uppercase">SEVEN MACROS. LIVE IN PROD.</h2>
+          <p class="text-secondary mt-2 max-w-2xl font-medium">Designed, tested, and launched at Kotak Neo across Onboarding, Attendance, Payroll, Exit, and Regulatory Compliance. Click any macro card to inspect its blueprint.</p>
+        </div>
+
+        <!-- Interactive Team Scale + Cost ROI Simulator -->
+        <div class="surface-card p-5 w-full lg:w-[27rem] shrink-0">
+          <div class="flex items-center justify-between text-xs font-mono-tech font-bold mb-2">
+            <span>TEAM SCALE SIMULATOR</span>
+            <span id="scaleBadge" class="px-2 py-0.5 bg-accent rounded font-extrabold">1.0x Scale</span>
+          </div>
+          <input id="scaleSlider" type="range" min="1" max="5" step="0.5" value="1" class="ops-slider" aria-label="Team scale multiplier" />
+
+          <div class="flex items-center justify-between text-xs font-mono-tech font-bold mt-3.5 mb-1.5">
+            <span>OPS COST RATE (ILLUSTRATIVE)</span>
+            <span id="rateBadge" class="px-2 py-0.5 bg-yellow-nb rounded font-extrabold">₹650 / hr</span>
+          </div>
+          <input id="rateSlider" type="range" min="300" max="2000" step="50" value="650" class="ops-slider" aria-label="Hourly HR ops cost in INR" />
+
+          <div class="grid grid-cols-3 gap-2 mt-4 pt-3.5 border-t-2 text-xs font-mono-tech" style="border-color: var(--border);">
+            <div>
+              <div class="text-muted text-[10px] font-bold">MONTHLY</div>
+              <div id="monthlySavedVal" class="text-base font-extrabold">23.1h</div>
+            </div>
+            <div>
+              <div class="text-muted text-[10px] font-bold">ANNUAL</div>
+              <div id="annualSavedVal" class="text-base font-extrabold">277.2h</div>
+            </div>
+            <div class="text-right">
+              <div class="text-muted text-[10px] font-bold">EST. VALUE/YR</div>
+              <div id="annualValueVal" class="text-base font-extrabold px-1.5 py-0.5 bg-accent rounded inline-block">₹1.80L</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter Pills + Search -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+        <div id="macroFilters" class="flex flex-wrap gap-2" role="group" aria-label="Filter macros by category"></div>
+        <div class="relative w-full sm:w-64">
+          <i data-lucide="search" class="w-4 h-4 text-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          <input id="macroSearchInput" type="text" placeholder="Filter macros or outputs..." class="w-full pl-9 pr-3 py-2 text-sm font-mono-tech focus:outline-none" style="border: 2px solid var(--border); border-radius: 6px; background: var(--bg-elev); box-shadow: 2px 2px 0px var(--border);" />
+        </div>
+      </div>
+
+      <!-- Balanced 2-Column Macro Grid -->
+      <div id="macroGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-8"></div>
+
+      <!-- INTERACTIVE LIVE M.01 MACRO SANDBOX -->
+      <div id="sandbox" class="scroll-mt-24 surface-card overflow-hidden mb-8">
+        <div class="px-5 py-4 border-b-2 flex flex-wrap items-center justify-between gap-3" style="border-color: var(--border); background: var(--bg-elev);">
+          <div>
+            <div class="flex items-center gap-2 text-[11px] font-mono-tech font-extrabold uppercase tracking-wider">
+              <span class="px-2 py-0.5 bg-coral-nb rounded">INTERACTIVE SANDBOX</span>
+              <span>M.01 · ONE CLICK, NINE FILES</span>
+            </div>
+            <h3 class="font-display text-xl font-bold mt-1.5">Test-Drive the Today's Joiner &amp; Darwinbox Activation Engine</h3>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <button id="runSandboxBtn" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 brutal-btn bg-accent font-mono-tech font-extrabold text-xs">
+              <i data-lucide="zap" class="w-3.5 h-3.5"></i>
+              <span id="runSandboxLabel">Generate 9-File Pack</span>
+            </button>
+            <button id="downloadDemoCsvBtn" type="button" class="inline-flex items-center gap-1.5 px-3.5 py-2 brutal-btn font-mono-tech font-bold text-xs" style="background: var(--bg-card);">
+              <i data-lucide="download" class="w-3.5 h-3.5"></i>
+              <span>Export CSV</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-5">
+          <div class="lg:col-span-5 flex flex-col justify-between gap-3.5">
+            <div>
+              <div class="flex items-center justify-between text-[11px] font-mono-tech font-bold text-muted mb-2">
+                <span>INPUT: OFFER_MASTER.XLSX</span>
+                <span class="px-2 py-0.5 bg-yellow-nb rounded text-[10px] font-extrabold">SYNTHETIC DEMO ROWS</span>
+              </div>
+              <div class="overflow-x-auto" style="border: 2px solid var(--border); border-radius: 6px; background: var(--bg-elev);">
+                <table class="w-full text-left text-xs font-mono-tech">
+                  <thead>
+                    <tr class="border-b-2 text-[10px] uppercase font-extrabold" style="border-color: var(--border); background: var(--bg);">
+                      <th class="p-2.5">ID</th>
+                      <th class="p-2.5">Role / Dept</th>
+                      <th class="p-2.5">Zone</th>
+                      <th class="p-2.5">DOJ</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y-2" style="border-color: var(--border-subtle);">
+                    <tr><td class="p-2.5 font-extrabold">DEMO-01</td><td class="p-2.5">RM · Retail</td><td class="p-2.5">West</td><td class="p-2.5">15-Oct</td></tr>
+                    <tr><td class="p-2.5 font-extrabold">DEMO-02</td><td class="p-2.5">Dealer · Broking</td><td class="p-2.5">West</td><td class="p-2.5">15-Oct</td></tr>
+                    <tr><td class="p-2.5 font-extrabold">DEMO-03</td><td class="p-2.5">Ops · KYC</td><td class="p-2.5">North</td><td class="p-2.5">15-Oct</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3 text-xs">
+              <div class="p-3.5 bg-coral-nb rounded" style="box-shadow: 3px 3px 0px #111111;">
+                <div class="text-[10px] font-mono-tech font-extrabold uppercase">Before (Manual)</div>
+                <div class="font-display font-bold text-base mt-0.5">24h / mo · 14 steps</div>
+                <div class="text-[11px] font-medium mt-0.5">Manual CSV split &amp; copy-paste</div>
+              </div>
+              <div class="p-3.5 bg-accent rounded" style="box-shadow: 3px 3px 0px #111111;">
+                <div class="text-[10px] font-mono-tech font-extrabold uppercase">After (M.01 VBA)</div>
+                <div class="font-display font-bold text-base mt-0.5">1h / mo · 1 click</div>
+                <div class="text-[11px] font-medium mt-0.5">9 files + 4 Outlook drafts</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+              <div id="sandboxTabs" class="flex flex-wrap gap-1.5 font-mono-tech text-[11px]">
+                <button type="button" data-sb-tab="tree" class="sb-tab-btn px-2.5 py-1.5 brutal-btn bg-accent font-extrabold">Folder Tree (9 Files)</button>
+                <button type="button" data-sb-tab="csv" class="sb-tab-btn px-2.5 py-1.5 brutal-btn font-bold" style="background: var(--bg-elev);">Darwinbox CSV</button>
+                <button type="button" data-sb-tab="outlook" class="sb-tab-btn px-2.5 py-1.5 brutal-btn font-bold" style="background: var(--bg-elev);">Outlook Draft (TO/CC)</button>
+              </div>
+              <span id="sandboxRunBadge" class="text-[11px] font-mono-tech font-extrabold px-2 py-0.5 bg-sky-nb rounded">● Ready · 0.0s</span>
+            </div>
+            <pre id="sandboxOutput" class="flex-1 p-4 font-mono-tech text-xs leading-relaxed text-[#F4F1E8] overflow-x-auto min-h-[195px]" style="background: var(--bg-code); border: 2.5px solid var(--border); border-radius: 6px; box-shadow: var(--shadow-accent);"></pre>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Grouped Chart.js: Manual vs Automated Hours -->
+      <div class="surface-card p-5 sm:p-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div>
+            <span class="inline-block px-2 py-0.5 text-[11px] font-mono-tech font-extrabold bg-sky-nb rounded mb-1.5">BEFORE VS. AFTER TELEMETRY</span>
+            <h3 class="font-display text-xl font-bold">Manual Effort vs. Automated Oversight (Hours / Month)</h3>
+          </div>
+          <span id="chartScaleNote" class="text-xs font-mono-tech font-bold text-muted">Showing 1.0x scale · 23.1h/mo saved (96% cycle-time compression)</span>
+        </div>
+        <div class="relative h-72 w-full">
+          <canvas id="macroChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03 — ABOUT, RECRUITER ROLE-FIT LENS, IDENTIFY() CONSOLE, 3 DISCIPLINES -->
+    <section id="about" class="scroll-mt-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t-2" style="border-color: var(--border);">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="inline-block px-2.5 py-0.5 text-xs font-mono-tech font-extrabold bg-sky-nb rounded mb-3">03 · PROFILE &amp; METHOD</span>
+          <h2 class="text-3xl sm:text-5xl font-bold tracking-tight uppercase">SYSTEMS SERVING THE BUSINESS.</h2>
+          <p class="text-secondary mt-2 max-w-2xl font-medium">Operational depth. Automation perspective.</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-1.5 font-mono-tech text-[11px]" role="group" aria-label="Recruiter role-fit lens">
+          <span class="font-extrabold mr-1">LENS:</span>
+          <button type="button" data-lens="all" class="lens-btn px-3 py-1.5 brutal-btn bg-accent font-extrabold">All Impact</button>
+          <button type="button" data-lens="automation" class="lens-btn px-3 py-1.5 brutal-btn font-bold" style="background: var(--bg-elev);">Automation</button>
+          <button type="button" data-lens="hris" class="lens-btn px-3 py-1.5 brutal-btn font-bold" style="background: var(--bg-elev);">HRIS &amp; MIS</button>
+          <button type="button" data-lens="governance" class="lens-btn px-3 py-1.5 brutal-btn font-bold" style="background: var(--bg-elev);">BFSI Ops</button>
+        </div>
+      </div>
+
+      <!-- Dynamic Role-Fit Banner -->
+      <div id="lensBanner" class="mb-6 px-4 py-3.5 bg-yellow-nb text-xs sm:text-sm font-semibold flex items-center gap-2.5" style="box-shadow: 4px 4px 0px #111111; border-radius: 6px;">
+        <i data-lucide="sparkles" class="w-4 h-4 shrink-0"></i>
+        <span id="lensBannerText">Full-spectrum HR Operations &amp; Automation profile: 9+ years operational discipline, 7 production VBA + MS Copilot macros, Darwinbox &amp; PeopleSoft governance.</span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start mb-10">
+        <div class="lg:col-span-6 space-y-5">
+          <div class="surface-card p-6 space-y-4 text-sm sm:text-base text-secondary leading-relaxed font-medium">
+            <p>
+              Raised in Mumbai, I completed my <strong class="text-current font-bold">Bachelor of Commerce (B.Com)</strong> while working early-morning and evening shifts — building an operational bias toward discipline, accuracy, and ownership from day one.
+            </p>
+            <p>
+              Five years managing housing society administration, accounting ledgers, vendor SLAs, and statutory compliance registers gave me a sharp eye for audit trails. That foundation propelled my transition into <strong class="text-current font-bold">ICICI Bank HR Operations</strong>, where I was selected from 33 branch banking officers and retained as <strong class="text-current font-bold">1 of only 5 top performers</strong> after a rigorous two-year evaluation.
+            </p>
+            <p>
+              At <strong class="text-current font-bold">Kotak Neo (Kotak Securities)</strong>, I built a working <strong class="text-current font-bold">Excel VBA + MS Copilot</strong> prototype and demonstrated it to senior leadership — earning a dedicated mandate to identify, architect, and ship production HR automations across Onboarding, Attendance, Payroll, Exit, and Compliance.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="surface-card p-5">
+              <div class="inline-flex items-center gap-1.5 px-2 py-0.5 bg-sky-nb rounded text-[11px] font-mono-tech font-extrabold uppercase mb-2.5">
+                <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>
+                <span>Education</span>
+              </div>
+              <div class="font-display font-bold text-base">Bachelor of Commerce (B.Com)</div>
+              <div class="text-xs text-secondary font-medium mt-1">Vivek College of Commerce, University of Mumbai</div>
+              <div class="text-xs font-mono-tech font-bold text-muted mt-1.5">April 2017</div>
+            </div>
+
+            <div class="surface-card p-5">
+              <div class="inline-flex items-center gap-1.5 px-2 py-0.5 bg-coral-nb rounded text-[11px] font-mono-tech font-extrabold uppercase mb-2.5">
+                <i data-lucide="languages" class="w-3.5 h-3.5"></i>
+                <span>Languages</span>
+              </div>
+              <div class="font-display font-bold text-base">Multilingual Fluency</div>
+              <div class="text-xs text-secondary font-medium mt-1">English · Hindi · Tamil · Marathi</div>
+              <div class="flex gap-1.5 mt-2.5 font-mono-tech text-[11px] font-extrabold">
+                <span class="px-2 py-0.5 bg-accent rounded">EN</span>
+                <span class="px-2 py-0.5 bg-yellow-nb rounded">HI</span>
+                <span class="px-2 py-0.5 bg-sky-nb rounded">TA</span>
+                <span class="px-2 py-0.5 bg-coral-nb rounded">MR</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive identify() Code Console -->
+        <div class="lg:col-span-6 overflow-hidden" style="background: var(--bg-code); border: 2.5px solid var(--border); border-radius: 6px; box-shadow: var(--shadow-accent);">
+          <div class="px-4 py-3 border-b-2 border-neutral-800 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-3 h-3 rounded-sm bg-[#FF8A5B] border border-black"></span>
+              <span class="w-3 h-3 rounded-sm bg-[#FFD43B] border border-black"></span>
+              <span class="w-3 h-3 rounded-sm bg-[#C8FF3D] border border-black"></span>
+              <span class="ml-2 font-mono-tech text-xs font-bold text-neutral-200">Profile / identify()</span>
+            </div>
+            <div class="flex items-center gap-1 font-mono-tech text-[11px]">
+              <button type="button" data-code-tab="js" class="code-tab-btn px-2.5 py-1 rounded bg-[#C8FF3D] text-[#111111] font-extrabold">JS SDK</button>
+              <button type="button" data-code-tab="json" class="code-tab-btn px-2.5 py-1 rounded text-neutral-300 hover:text-white font-bold">JSON</button>
+              <button type="button" data-code-tab="brief" class="code-tab-btn px-2.5 py-1 rounded text-neutral-300 hover:text-white font-bold">Brief</button>
+              <button id="copyCodeBtn" type="button" class="ml-1 px-2.5 py-1 rounded border border-neutral-600 text-neutral-200 hover:bg-[#FFD43B] hover:text-[#111111] font-bold transition-colors" title="Copy snippet">Copy</button>
+            </div>
+          </div>
+          <pre id="codeConsoleOutput" class="p-5 text-xs sm:text-[13px] font-mono-tech leading-relaxed text-[#F4F1E8] overflow-x-auto"></pre>
+        </div>
+      </div>
+
+      <!-- Three Disciplines -->
+      <div class="mb-4">
+        <span class="px-2.5 py-1 bg-[#111111] text-[#C8FF3D] text-xs font-mono-tech font-extrabold uppercase tracking-widest rounded">IDENTIFY · AUTOMATE · GOVERN METHOD</span>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <div data-discipline="automation" class="discipline-card surface-card p-6">
+          <div class="w-11 h-11 bg-accent rounded flex items-center justify-center mb-4" style="box-shadow: 3px 3px 0px #111111;">
+            <i data-lucide="zap" class="w-5 h-5"></i>
+          </div>
+          <div class="text-[11px] font-mono-tech font-extrabold text-muted mb-1">DISCIPLINE 01</div>
+          <h3 class="font-display text-xl font-bold">HR Process Automation</h3>
+          <p class="text-xs sm:text-sm text-secondary mt-2 mb-4 font-medium">Spotting high-friction manual spreadsheets and shipping production-tested automation rapidly.</p>
+          <div class="flex flex-wrap gap-1.5 font-mono-tech text-[11px] font-bold">
+            <span class="px-2 py-1 bg-accent-soft rounded">Excel VBA Macros</span>
+            <span class="px-2 py-1 bg-accent-soft rounded">MS Copilot GenAI</span>
+            <span class="px-2 py-1 bg-accent-soft rounded">Outlook Auto-Drafts</span>
+            <span class="px-2 py-1 bg-accent-soft rounded">UAT to Live</span>
+          </div>
+        </div>
+
+        <div data-discipline="hris" class="discipline-card surface-card p-6">
+          <div class="w-11 h-11 bg-sky-nb rounded flex items-center justify-center mb-4" style="box-shadow: 3px 3px 0px #111111;">
+            <i data-lucide="layers" class="w-5 h-5"></i>
+          </div>
+          <div class="text-[11px] font-mono-tech font-extrabold text-muted mb-1">DISCIPLINE 02</div>
+          <h3 class="font-display text-xl font-bold">HRIS &amp; People Analytics</h3>
+          <p class="text-xs sm:text-sm text-secondary mt-2 mb-4 font-medium">Keeping employee master records clean while surfacing leadership-ready MIS and parity audits.</p>
+          <div class="flex flex-wrap gap-1.5 font-mono-tech text-[11px] font-bold">
+            <span class="px-2 py-1 bg-accent-soft rounded">Darwinbox HRIS</span>
+            <span class="px-2 py-1 bg-accent-soft rounded">Oracle PeopleSoft</span>
+            <span class="px-2 py-1 bg-accent-soft rounded">TALLINT HireCraft</span>
+            <span class="px-2 py-1 bg-accent-soft rounded">Executive MIS</span>
+          </div>
+        </div>
+
+        <div data-discipline="governance" class="discipline-card surface-card p-6">
+          <div class="w-11 h-11 bg-yellow-nb rounded flex items-center justify-center mb-4" style="box-shadow: 3px 3px 0px #111111;">
+            <i data-lucide="shield-check" class="w-5 h-5"></i>
+          </div>
+          <div class="text-[11px] font-mono-tech font-extrabold text-muted mb-1">DISCIPLINE 03</div>
+          <h3 class="font-display text-xl font-bold">Lifecycle &amp; Audit Governance</h3>
+          <p class="text-xs sm:text-sm text-secondary mt-2 mb-4 font-medium">Protecting payroll cut-offs, onboarding TAT SLAs, and regulatory compliance with zero audit errors.</p>
+          <div class="flex flex-wrap gap-1.5 font-mono-tech text-[11px] font-bold">
+            <span class="px-2 py-1 bg-accent-soft rounded">PAN-India Onboarding</span>
+            <span class="px-2 py-1 bg-accent-soft rounded">Payroll Controls</span>
+            <span class="px-2 py-1 bg-accent-soft rounded">LBC &amp; Exit Governance</span>
+            <span class="px-2 py-1 bg-accent-soft rounded">Zero Audit Errors</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 04 — FIELD NOTES -->
+    <section id="notes" class="scroll-mt-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t-2" style="border-color: var(--border);">
+      <div class="mb-10">
+        <span class="inline-block px-2.5 py-0.5 text-xs font-mono-tech font-extrabold bg-coral-nb rounded mb-3">04 · FIELD NOTES</span>
+        <h2 class="text-3xl sm:text-5xl font-bold tracking-tight uppercase">NOTES FROM THE FLOOR.</h2>
+        <p class="text-secondary mt-2 max-w-2xl font-medium">Practical write-ups on prototyping HR automation, architecting multi-file pipelines, and building audit-proof BFSI operations.</p>
+      </div>
+
+      <div id="notesGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+    </section>
+
+    <!-- SECTION 05 — CONTACT & RESUME HUB -->
+    <section id="contact" class="scroll-mt-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t-2" style="border-color: var(--border);">
+      <div class="mb-10">
+        <span class="inline-block px-2.5 py-0.5 text-xs font-mono-tech font-extrabold bg-accent rounded mb-3">05 · CONTACT &amp; CREDENTIALS</span>
+        <h2 class="text-3xl sm:text-5xl font-bold tracking-tight uppercase">LET'S BUILD RELIABLE HR OPS.</h2>
+        <p class="text-secondary mt-2 max-w-2xl font-medium">Open to HR Operations, HRIS Governance, and HR Process Automation leadership opportunities in Mumbai and across India.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-5 space-y-5">
+          <div class="surface-card p-6">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <span class="inline-block px-2 py-0.5 bg-yellow-nb rounded text-[10px] font-mono-tech font-extrabold uppercase">ATS-Ready Document</span>
+                <h3 class="font-display text-xl font-bold mt-2">Easter_Raj_Resume_2026</h3>
+                <p class="text-xs text-secondary mt-1 font-medium">Clean, parser-friendly resume covering Kotak Neo, ICICI Bank, 7 production VBA macros, and B.Com credentials.</p>
+              </div>
+              <div class="w-11 h-11 bg-accent rounded flex items-center justify-center shrink-0" style="box-shadow: 3px 3px 0px #111111;">
+                <i data-lucide="file-badge-2" class="w-5 h-5"></i>
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mt-5">
+              <button id="contactPreviewCvBtn" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 brutal-btn bg-accent font-mono-tech font-extrabold text-xs">
+                <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+                <span>Preview CV</span>
+              </button>
+              <button id="contactDocBtn" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 brutal-btn bg-yellow-nb font-mono-tech font-extrabold text-xs">
+                <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                <span>.DOC</span>
+              </button>
+              <button id="contactPrintBtn" type="button" class="inline-flex items-center justify-center gap-1.5 px-3 py-2.5 brutal-btn font-mono-tech font-extrabold text-xs" style="background: var(--bg-elev);">
+                <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+                <span>Save PDF</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="surface-card p-6 space-y-4">
+            <div class="flex items-center justify-between gap-3 pb-4 border-b-2" style="border-color: var(--border-subtle);">
+              <div class="min-w-0">
+                <div class="text-[10px] font-mono-tech font-extrabold text-muted uppercase">Email</div>
+                <a href="mailto:easterraj321@gmail.com" class="font-bold text-sm hover:underline break-all">easterraj321@gmail.com</a>
+              </div>
+              <button id="copyEmailBtn" type="button" class="px-3 py-1.5 brutal-btn text-xs font-mono-tech font-extrabold shrink-0" style="background: var(--bg-elev);">
+                Copy email
+              </button>
+            </div>
+
+            <div class="flex items-center justify-between gap-3 pb-4 border-b-2" style="border-color: var(--border-subtle);">
+              <div>
+                <div class="text-[10px] font-mono-tech font-extrabold text-muted uppercase">Phone &amp; Base</div>
+                <div class="font-bold text-sm">+91 9987973836 · Mumbai, Maharashtra</div>
+              </div>
+              <button id="copyPhoneBtn" type="button" class="px-3 py-1.5 brutal-btn text-xs font-mono-tech font-extrabold shrink-0" style="background: var(--bg-elev);">
+                Copy
+              </button>
+            </div>
+
+            <div class="flex items-center justify-between gap-3">
+              <div>
+                <div class="text-[10px] font-mono-tech font-extrabold text-muted uppercase">LinkedIn</div>
+                <div class="font-bold text-sm">Easter Raj</div>
+              </div>
+              <a href="https://www.linkedin.com/in/easter-raj-00348b142/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 brutal-btn bg-sky-nb font-mono-tech text-xs font-extrabold">
+                <span>Open Profile</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Smart WhatsApp Message Composer -->
+        <div class="lg:col-span-7 surface-card p-6 sm:p-7">
+          <div class="flex items-center justify-between gap-3 mb-4">
+            <div>
+              <span class="inline-block px-2 py-0.5 bg-accent rounded text-[10px] font-mono-tech font-extrabold uppercase">Instant Outreach</span>
+              <h3 class="font-display text-xl font-bold mt-1.5">WhatsApp Message Composer</h3>
+            </div>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-[#111111] text-[#C8FF3D] rounded text-[11px] font-mono-tech font-extrabold">
+              <span class="w-2 h-2 rounded-full bg-[#C8FF3D]"></span>
+              Direct Chat
+            </span>
+          </div>
+
+          <p class="text-xs text-secondary font-medium mb-3">Choose a quick starter template or customize your message before launching WhatsApp:</p>
+
+          <div id="waPresets" class="flex flex-wrap gap-2 mb-4">
+            <button type="button" data-wa-preset="role" class="wa-preset-btn px-3 py-1.5 brutal-btn bg-accent text-xs font-mono-tech font-extrabold">HR Ops &amp; Automation Role</button>
+            <button type="button" data-wa-preset="portfolio" class="wa-preset-btn px-3 py-1.5 brutal-btn text-xs font-mono-tech font-bold" style="background: var(--bg-elev);">HRIS &amp; Macro Portfolio</button>
+            <button type="button" data-wa-preset="network" class="wa-preset-btn px-3 py-1.5 brutal-btn text-xs font-mono-tech font-bold" style="background: var(--bg-elev);">Quick Networking</button>
+          </div>
+
+          <label for="waMessageInput" class="sr-only">WhatsApp message</label>
+          <textarea id="waMessageInput" rows="4" class="w-full p-3.5 text-sm font-medium leading-relaxed focus:outline-none" style="border: 2px solid var(--border); border-radius: 6px; background: var(--bg-elev); color: var(--text); box-shadow: 3px 3px 0px var(--border);"></textarea>
+
+          <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
+            <span class="text-xs font-mono-tech font-bold text-muted">Target: +91 9987973836</span>
+            <div class="flex items-center gap-2.5">
+              <button id="copyWaTextBtn" type="button" class="px-3.5 py-2.5 brutal-btn text-xs font-mono-tech font-extrabold" style="background: var(--bg-elev);">
+                Copy Text
+              </button>
+              <a id="waLaunchLink" href="https://wa.me/919987973836" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 brutal-btn bg-accent font-mono-tech font-extrabold text-xs sm:text-sm">
+                <i data-lucide="send" class="w-4 h-4"></i>
+                <span>Open in WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CLEAN NEO-BRUTALIST FOOTER -->
+  <footer class="border-t-2 mt-8" style="border-color: var(--border); background: #111111; color: #F4F1E8;">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs font-mono-tech">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <span class="font-extrabold text-[#C8FF3D]">© 2026 EASTER RAJ</span>
+        <button id="toggleMotionBtn" type="button" class="inline-flex items-center gap-1.5 text-neutral-300 hover:text-[#C8FF3D] font-bold">
+          <span id="motionDot" class="w-2 h-2 rounded-full bg-[#C8FF3D]"></span>
+          <span id="motionLabel">Signal: Live — Pause animations</span>
+        </button>
+      </div>
+      <div class="flex flex-wrap items-center gap-4 font-bold">
+        <a href="https://www.linkedin.com/in/easter-raj-00348b142/" target="_blank" rel="noopener noreferrer" class="hover:text-[#C8FF3D] transition-colors">LinkedIn ↗</a>
+        <a href="https://wa.me/919987973836" target="_blank" rel="noopener noreferrer" class="hover:text-[#C8FF3D] transition-colors">WhatsApp ↗</a>
+        <button id="footerCvBtn" type="button" class="hover:text-[#C8FF3D] transition-colors">Download CV ↓</button>
+        <a href="#top" class="px-2.5 py-1 bg-[#C8FF3D] text-[#111111] rounded font-extrabold">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MACRO BLUEPRINT MODAL -->
+  <div id="macroModal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="macroModalTitle">
+    <div class="surface-card max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-7 relative">
+      <button id="closeMacroModal" type="button" class="absolute top-4 right-4 w-9 h-9 brutal-btn flex items-center justify-center" style="background: var(--bg-elev);" aria-label="Close macro modal">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+      <div id="macroModalBody"></div>
+    </div>
+  </div>
+
+  <!-- FIELD NOTE READER MODAL -->
+  <div id="noteModal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="noteModalTitle">
+    <div class="surface-card max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 relative">
+      <button id="closeNoteModal" type="button" class="absolute top-4 right-4 w-9 h-9 brutal-btn flex items-center justify-center" style="background: var(--bg-elev);" aria-label="Close field note">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+      <div id="noteModalBody"></div>
+      <div class="mt-6 pt-4 border-t-2 flex items-center justify-between gap-3" style="border-color: var(--border);">
+        <button id="prevNoteBtn" type="button" class="px-3.5 py-2 brutal-btn text-xs font-mono-tech font-extrabold" style="background: var(--bg-elev);">← Previous Note</button>
+        <button id="nextNoteBtn" type="button" class="px-3.5 py-2 brutal-btn bg-accent text-xs font-mono-tech font-extrabold">Next Note →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ATS RESUME PREVIEW MODAL -->
+  <div id="cvModal" class="hidden fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="cvModalTitle">
+    <div class="surface-card max-w-4xl w-full max-h-[92vh] flex flex-col overflow-hidden">
+      <div class="px-5 py-4 border-b-2 flex flex-wrap items-center justify-between gap-3" style="border-color: var(--border); background: var(--bg-elev);">
+        <div>
+          <h3 id="cvModalTitle" class="font-display font-bold text-base">Easter_Raj_Resume_2026 — ATS Preview</h3>
+          <p class="text-xs text-muted font-mono-tech font-semibold">Structured single-column ATS format</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="modalCopyCvBtn" type="button" class="px-3 py-1.5 brutal-btn text-xs font-mono-tech font-bold" style="background: var(--bg-card);">Copy Text</button>
+          <button id="modalDocCvBtn" type="button" class="px-3 py-1.5 brutal-btn bg-yellow-nb text-xs font-mono-tech font-extrabold">Download .DOC</button>
+          <button id="modalPrintCvBtn" type="button" class="px-3.5 py-1.5 brutal-btn bg-accent text-xs font-mono-tech font-extrabold">Print / Save PDF</button>
+          <button id="closeCvModal" type="button" class="w-8 h-8 brutal-btn flex items-center justify-center" style="background: var(--bg-card);" aria-label="Close resume modal">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+      <div class="p-5 sm:p-8 overflow-y-auto bg-white text-slate-900">
+        <div id="cvPreviewContent" class="max-w-3xl mx-auto text-sm leading-relaxed"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- COMMAND PALETTE MODAL -->
+  <div id="cmdModal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-start justify-center pt-[12vh] p-4" role="dialog" aria-modal="true" aria-label="Command palette">
+    <div class="surface-card max-w-lg w-full overflow-hidden">
+      <div class="p-3.5 border-b-2 flex items-center gap-2.5" style="border-color: var(--border); background: var(--bg-elev);">
+        <i data-lucide="search" class="w-4 h-4"></i>
+        <input id="cmdInput" type="text" placeholder="Type to jump — use ↑ ↓ and Enter..." class="w-full bg-transparent text-sm font-mono-tech font-bold focus:outline-none" />
+        <button id="closeCmdBtn" type="button" class="text-[11px] font-mono-tech font-extrabold px-2 py-0.5 bg-yellow-nb rounded">ESC</button>
+      </div>
+      <div id="cmdList" class="max-h-72 overflow-y-auto p-2 space-y-1"></div>
+      <div class="px-3.5 py-2 border-t-2 flex items-center justify-between text-[10px] font-mono-tech font-bold text-muted" style="border-color: var(--border); background: var(--bg-elev);">
+        <span>↑↓ Navigate · ↵ Execute · ESC Close</span>
+        <span>Easter Raj Portfolio</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 px-4 py-2.5 font-mono-tech text-xs font-extrabold bg-accent transition-all duration-150 opacity-0 translate-y-2 pointer-events-none" style="box-shadow: 4px 4px 0px #111111; border-radius: 6px;"></div>
+
+  <!-- DEDICATED PRINT-ONLY ATS RESUME SHEET -->
+  <div id="printCvSheet"></div>
+
+  <script>
+    const PIPELINE_NODES = {
+      'SRC.01': {
+        badge: 'SRC.01 · INPUT STREAM',
+        title: 'Offer Master & Pre-Offer Data (XLSX)',
+        desc: 'PAN-India pre-offer and joiner master sheets containing candidate details, DOJ, grade, location, and onboarding readiness status.',
+        log: '[00.4s] Parsed Offer Master XLSX — validated joiner schema & mandatory fields.'
+      },
+      'SRC.02': {
+        badge: 'SRC.02 · INPUT STREAM',
+        title: 'Attendance & Swipe Logs (RAW)',
+        desc: 'Raw daily attendance dumps feeding absconding ageing buckets (6d, 7–14d, >14d) and 3+ continuous absenteeism payroll cut-off checks.',
+        log: '[01.1s] Ingested raw attendance logs — flagged ageing & 3-day continuous exceptions.'
+      },
+      'SRC.03': {
+        badge: 'SRC.03 · INPUT STREAM',
+        title: 'Darwinbox & Oracle PeopleSoft (HRIS)',
+        desc: 'Authoritative employee lifecycle records, reporting hierarchies, resignation approvals, LWD trackers, and compensation/grade structures.',
+        log: '[01.8s] Synced Darwinbox & PeopleSoft HRIS snapshots — zero schema drift.'
+      },
+      'ENG.00': {
+        badge: 'ENGINE · CORE TRANSFORM',
+        title: 'Excel VBA + MS Copilot Automation Engine',
+        desc: '7 live production VBA macros built at Kotak Neo (first macro UAT to live in 15 days), compressing a 24-hour monthly manual workflow down to 1 hour (96% cycle-time reduction).',
+        log: '[04.2s] Executed 7 VBA + MS Copilot macros — cross-checked parity, LBC & compliance.'
+      },
+      'DST.01': {
+        badge: 'DST.01 · AUTOMATED OUTPUT',
+        title: '9-File Activation Pack (5 CSV + 4 XLSX)',
+        desc: 'Auto-generates 1 dated folder containing 5 Darwinbox-ready import CSVs and 4 stakeholder-formatted XLSX trackers in a single click.',
+        log: '[05.6s] Generated dated folder: 5 Darwinbox CSVs + 4 stakeholder XLSX files.'
+      },
+      'DST.02': {
+        badge: 'DST.02 · AUTOMATED OUTPUT',
+        title: 'Dynamic Outlook Drafts (TO / CC)',
+        desc: 'Creates ready-to-review Outlook email drafts with dynamic TO/CC routing for HRRMs, RHRs, Payroll, and Finance escalations.',
+        log: '[06.5s] Prepared dynamic Outlook drafts with HRRM / RHR / Payroll TO & CC routing.'
+      },
+      'DST.03': {
+        badge: 'DST.03 · AUTOMATED OUTPUT',
+        title: 'Executive MIS & Compliance Audits (LIVE)',
+        desc: 'Publishes monthly HR MIS dashboards, Manager–Subordinate Grade & CTC parity audits, and Dealer Landline regulatory compliance lists.',
+        log: '[07.5s] Published Executive MIS & Audit dashboards — 24h/mo compressed to 1h/mo.'
+      }
+    };
+
+    const ROLES = [
+      {
+        id: 'kotak',
+        org: 'Kotak Neo (Kotak Securities Ltd.)',
+        shortOrg: 'Kotak Neo',
+        title: 'Team Member — HR Operations & Process Automation',
+        period: 'May 2026 — Present',
+        location: 'Mumbai, Maharashtra',
+        tags: 'HR Automation / Darwinbox HRIS / PAN-India Lifecycle',
+        chips: ['OFFER MASTER', 'ATTENDANCE LOGS', 'VBA + COPILOT', 'DARWINBOX CSVS', 'OUTLOOK DRAFTS', 'MIS DASHBOARDS'],
+        summary: 'Transitioned from managing PAN-India pre-offer operations into a dedicated HR Process Automation role after building a working Excel VBA + MS Copilot prototype and demonstrating it to senior leadership.',
+        bullets: [
+          'Delivered the first production automation macro from UAT to live deployment in 15 days, reducing a 24-hour monthly manual workflow to 1 hour (saving 23 hours/month).',
+          'Relieved of routine transactional workload by senior leadership to identify, analyze, and automate manual Excel processes across HR Operations.',
+          'Designed, tested, and launched 7 full-scale production VBA macros between September and October 2026 across Onboarding, Attendance, Payroll, and Exit governance.',
+          'Publishes monthly HR MIS reports, leadership dashboards, and hierarchy/compensation parity audits using Darwinbox HRIS.'
+        ],
+        metrics: [
+          { label: 'Cycle-Time Reduction', value: '96% (24h → 1h)', bg: 'bg-accent' },
+          { label: 'Production VBA Tools', value: '7 Live Macros', bg: 'bg-yellow-nb' },
+          { label: 'Core HRIS Platform', value: 'Darwinbox', bg: 'bg-sky-nb' }
+        ]
+      },
+      {
+        id: 'icici-hr',
+        org: 'ICICI Bank Limited',
+        shortOrg: 'ICICI Bank (HR Ops)',
+        title: 'HR Operations & Recruitment Executive',
+        period: 'Sep 2022 — May 2026',
+        location: 'Mumbai, Maharashtra',
+        tags: 'West Zone Onboarding / Oracle PeopleSoft / Audit Compliance',
+        chips: ['HIRECRAFT ATS', 'PRE-BOARDING', 'KYC & DOC AUDIT', 'ORACLE PEOPLESOFT', '100+ MONTHLY HIRES', 'WEST ZONE MIS'],
+        summary: 'Managed end-to-end employee onboarding, documentation compliance, and HRIS lifecycle validation for high-volume retail banking recruitment across the West Zone.',
+        bullets: [
+          'Selected among 33 branch banking officers for internal transfer into HR Operations and retained as 1 of only 5 top performers after a rigorous 2-year evaluation.',
+          'Directed onboarding operations for 100+ monthly retail hires across the West Zone with 100% adherence to Turnaround Time (TAT) SLAs.',
+          'Validated employee lifecycle records, KYC documentation, and joining compliance in Oracle PeopleSoft HRIS and TALLINT HireCraft ATS with zero audit discrepancies.',
+          'Built daily joining trackers and monthly HR operations dashboards while driving pre-boarding candidate engagement to improve offer-to-join conversion.'
+        ],
+        metrics: [
+          { label: 'Top Performer Retention', value: '1 of 5 (of 33)', bg: 'bg-accent' },
+          { label: 'Monthly Volume', value: '100+ Hires', bg: 'bg-yellow-nb' },
+          { label: 'Audit & SLA Standard', value: '100% TAT · 0 Errors', bg: 'bg-coral-nb' }
+        ]
+      },
+      {
+        id: 'icici-branch',
+        org: 'ICICI Bank Limited',
+        shortOrg: 'ICICI Bank (Branch)',
+        title: 'Relationship Manager — Branch Banking',
+        period: 'Jul 2022 — Sep 2022',
+        location: 'Mumbai, Maharashtra',
+        tags: 'Retail Banking Operations / KYC Governance / Client Portfolio',
+        chips: ['CLIENT ONBOARDING', 'KYC VERIFICATION', 'BRANCH OPS', 'PROCESS DISCIPLINE', 'FAST-TRACK HR TRANSFER'],
+        summary: 'Managed retail banking transactions, customer documentation, and KYC compliance — earning a fast-track internal selection into regional HR Operations inside 60 days.',
+        bullets: [
+          'Managed day-to-day retail banking transactions, customer onboarding documentation, and strict KYC verification standards.',
+          'Demonstrated process rigor and operational precision that earned internal selection into West Zone HR Operations within 2 months.'
+        ],
+        metrics: [
+          { label: 'Fast-Track Transition', value: '2 Months', bg: 'bg-accent' },
+          { label: 'Compliance Standard', value: '100% KYC Audit', bg: 'bg-sky-nb' },
+          { label: 'Operational Base', value: 'Mumbai', bg: 'bg-yellow-nb' }
+        ]
+      },
+      {
+        id: 'society',
+        org: 'Aadya Habitat LLP · Zipgrid · Satellite Garden CHS',
+        shortOrg: 'Aadya / Zipgrid / CHS',
+        title: 'Society Manager — Accounts, Administration & Compliance',
+        period: 'Jun 2017 — Jul 2022',
+        location: 'Mumbai, Maharashtra',
+        tags: 'Multi-Site Administration / Statutory Registers / Accounting',
+        chips: ['BILLING & ACCOUNTS', 'STATUTORY REGISTERS', 'VENDOR SLAS', 'AUDIT GOVERNANCE', 'COMMITTEE OPS'],
+        summary: 'Five foundational years leading multi-site society administration, accounting ledgers, vendor SLAs, and statutory audit compliance across three Mumbai residential entities.',
+        bullets: [
+          'Aadya Habitat LLP (Alta Monte Tower C CHS, Aug 2020 – Jul 2022): End-to-end society administration, accounting ledgers, vendor SLAs, and statutory audit compliance.',
+          'Myashiana Management Services Pvt. Ltd. / Zipgrid (Oberoi Splendor, Jan 2020 – Aug 2020): Statutory compliance registers, documentation governance, and resident operations.',
+          'Satellite Garden D-1 C.H.S. Ltd. (Jun 2017 – Dec 2019): Billing cycles, financial record-keeping, committee meetings, and facility operations alongside completing B.Com.'
+        ],
+        metrics: [
+          { label: 'Foundational Tenure', value: '5 Years', bg: 'bg-accent' },
+          { label: 'Core Focus', value: 'Audit & Accounts', bg: 'bg-yellow-nb' },
+          { label: 'Organizations Served', value: '3 Entities', bg: 'bg-coral-nb' }
+        ]
+      }
+    ];
+
+    const CAT_BADGE_CLASS = {
+      onboarding: 'bg-accent',
+      attendance: 'bg-yellow-nb',
+      exit: 'bg-coral-nb',
+      compliance: 'bg-sky-nb'
+    };
+
+    const MACROS = [
+      {
+        id: 'M.01',
+        hours: 7.8,
+        autoHours: 0.3,
+        category: 'onboarding',
+        categoryLabel: 'Onboarding',
+        name: "Today's Joiner Multi-File & Darwinbox Activation Engine",
+        tags: 'Onboarding · Darwinbox CSVs · Outlook Automation',
+        output: '1 Dated Folder + 5 Darwinbox CSVs + 4 Stakeholder XLSX + 4 Outlook Drafts',
+        input: 'PAN-India Offer Master & Daily Joiner Sheet (XLSX)',
+        logic: 'Validates joiner fields, creates a dated directory automatically, splits data into 5 Darwinbox-formatted upload CSVs and 4 stakeholder XLSX files, and builds 4 ready-to-send Outlook drafts.',
+        safeguard: 'Eliminates manual copy-paste mismatches across 9 downstream files and enforces Darwinbox upload schema consistency.'
+      },
+      {
+        id: 'M.02',
+        hours: 4.8,
+        autoHours: 0.2,
+        category: 'attendance',
+        categoryLabel: 'Attendance & Payroll',
+        name: 'Absconding Identification & Dynamic HRRM/RHR Escalator',
+        tags: 'Attendance Governance · Dynamic To/CC Routing',
+        output: 'Ageing Bucket Summary (6d, 7–14d, >14d) + Dynamic HRRM/RHR Emails',
+        input: 'Raw Attendance Logs + Employee-HRRM/RHR Mapping Table',
+        logic: 'Computes continuous absence streaks, categorizes cases into 6d, 7–14d, and >14d ageing buckets, and auto-drafts Outlook escalations with dynamic TO/CC recipients.',
+        safeguard: 'Ensures timely absconding follow-ups and clean audit trails before payroll lock.'
+      },
+      {
+        id: 'M.03',
+        hours: 3.4,
+        autoHours: 0.15,
+        category: 'attendance',
+        categoryLabel: 'Attendance & Payroll',
+        name: '3-Day Continuous Absenteeism Payroll Cut-Off Alert',
+        tags: 'Payroll Protection · Attendance Regularization',
+        output: '3+ Continuous Absenteeism Exception Report + Reminder Triggers',
+        input: 'Pre-Cut-Off Attendance Dump',
+        logic: 'Scans employee attendance grids for 3+ consecutive unregularized absent days ahead of payroll cut-off and triggers structured regularization reminders.',
+        safeguard: 'Prevents avoidable salary holds and post-payroll adjustment tickets.'
+      },
+      {
+        id: 'M.04',
+        hours: 2.9,
+        autoHours: 0.12,
+        category: 'exit',
+        categoryLabel: 'Exit & LBC',
+        name: 'Notice Period Ledger Balance Confirmation (LBC) Tracker',
+        tags: 'Exit Clearance · Master File Sync · Payroll Alert',
+        output: 'Updated LBC Master File + Pending Clearance Emails to Payroll/Finance',
+        input: 'Active Notice Period Roster + Ledger Balance Master',
+        logic: 'Reconciles notice-period employees against LBC records, updates the master tracker automatically, and drafts pending clearance alerts to Payroll and Finance.',
+        safeguard: 'Protects Full & Final (F&F) settlement accuracy and prevents unrecovered balances.'
+      },
+      {
+        id: 'M.05',
+        hours: 1.9,
+        autoHours: 0.1,
+        category: 'exit',
+        categoryLabel: 'Exit & LBC',
+        name: 'Pending Resignation Approval & Days-to-LWD Escalator',
+        tags: 'Exit Governance · LWD Urgency Bucketing',
+        output: 'Days-to-LWD Urgency Bucket Dashboard + HRRM Reminder Drafts',
+        input: 'Darwinbox Resignation Status Export',
+        logic: 'Calculates remaining days to Last Working Day (LWD), groups pending manager/HR approvals into urgency buckets, and generates targeted HRRM reminder drafts.',
+        safeguard: 'Eliminates last-minute exit bottlenecks and ensures clean offboarding SLAs.'
+      },
+      {
+        id: 'M.06',
+        hours: 1.4,
+        autoHours: 0.08,
+        category: 'compliance',
+        categoryLabel: 'Compliance & Parity',
+        name: 'Manager–Subordinate Grade & CTC Parity Audit Dashboard',
+        tags: 'Compensation & Hierarchy Audit · Executive Dashboard',
+        output: 'Executive Parity Dashboard + Grade/CTC Exception List',
+        input: 'Darwinbox Hierarchy & Compensation Master',
+        logic: 'Cross-joins reporting managers against direct reports to flag grade inversions or CTC parity anomalies into an executive-ready audit dashboard.',
+        safeguard: 'Surfaces structural compensation and reporting anomalies for leadership review.'
+      },
+      {
+        id: 'M.07',
+        hours: 0.9,
+        autoHours: 0.05,
+        category: 'compliance',
+        categoryLabel: 'Compliance & Parity',
+        name: 'Dealer Landline Regulatory Compliance Auditor',
+        tags: 'Dealing Room Compliance · Automated HRRM Follow-Up',
+        output: 'Non-Compliant Dealer List + HRRM Action Emails',
+        input: 'Dealing Room Employee Roster + Landline Compliance Register',
+        logic: 'Audits dealing room personnel against mandatory landline compliance records, isolates non-compliant cases, and builds immediate HRRM follow-up drafts.',
+        safeguard: 'Maintains continuous broking regulatory readiness across dealing teams.'
+      }
+    ];
+
+    const SANDBOX_OUTPUTS = {
+      tree: `2026-10-15_Todays_Joiners/   [Auto-created by M.01]
+├── Darwinbox_Import_CSVs/ (5 CSV Files)
+│   ├── 01_Darwinbox_Employee_Master.csv        (3 rows · schema OK)
+│   ├── 02_Darwinbox_Org_Hierarchy.csv          (3 rows · schema OK)
+│   ├── 03_Darwinbox_Compensation_Map.csv       (3 rows · schema OK)
+│   ├── 04_Darwinbox_KYC_Compliance.csv         (3 rows · schema OK)
+│   └── 05_Darwinbox_Attendance_Policy.csv      (3 rows · schema OK)
+├── Stakeholder_Trackers/ (4 XLSX Files)
+│   ├── 06_IT_Asset_Provisioning.xlsx
+│   ├── 07_Payroll_Activation_Sheet.xlsx
+│   ├── 08_HRRM_Welcome_Tracker.xlsx
+│   └── 09_Compliance_Signoff_Pack.xlsx
+└── Outlook_AutoDrafts/ (4 Dynamic Drafts queued in Outlook)`,
+      csv: `EMP_ID,ROLE,DEPARTMENT,ZONE,DOJ,DARWINBOX_STATUS,KYC_AUDIT
+DEMO-01,Relationship Manager,Retail,West,2026-10-15,READY_FOR_ACTIVATION,VERIFIED
+DEMO-02,Dealer,Broking,West,2026-10-15,READY_FOR_ACTIVATION,VERIFIED
+DEMO-03,Operations Executive,KYC,North,2026-10-15,READY_FOR_ACTIVATION,VERIFIED`,
+      outlook: `TO:      hrrm-west@org-demo.local; payroll-ops@org-demo.local
+CC:      rhr-west@org-demo.local; hris-governance@org-demo.local
+SUBJECT: [M.01 Auto-Pack] Today's Joiners Activation — 15 Oct 2026 (3 Joiners)
+ATTACH:  07_Payroll_Activation_Sheet.xlsx, 08_HRRM_Welcome_Tracker.xlsx
+
+Hi Team,
+Today's Joiner Activation Pack has been generated and validated:
+• Total Joiners Processed: 3 (West: 2 | North: 1)
+• Darwinbox Import CSVs: 5/5 schema-checked (0 discrepancies)
+• Action Required: Complete Day-1 IT & Payroll activation per SLA.`
+    };
+
+    const LENS_COPY = {
+      all: 'Full-spectrum HR Operations & Automation profile: 9+ years operational discipline, 7 production VBA + MS Copilot macros, Darwinbox & PeopleSoft governance.',
+      automation: 'Automation Lens: Shipped 7 production Excel VBA + MS Copilot macros at Kotak Neo (first macro UAT→Live in 15 days), cutting a 24h/mo workflow to 1h/mo (-96%).',
+      hris: 'HRIS & Analytics Lens: Governs Darwinbox HRIS, Oracle PeopleSoft, and TALLINT HireCraft ATS while publishing monthly Executive MIS & Grade/CTC parity audits.',
+      governance: 'BFSI Ops Lens: Retained as 1 of 5 top performers out of 33 at ICICI Bank; directed 100+ monthly West Zone hires at 100% TAT SLA with zero audit discrepancies.'
+    };
+
+    const FIELD_NOTES = [
+      {
+        num: '01 · Automation',
+        badgeClass: 'bg-accent',
+        date: 'Oct 2026',
+        readTime: '3 min read',
+        title: 'Why Smart HR Teams Still Work Manually—And How to Fix It by Shipping a Prototype',
+        summary: 'How building a working Excel VBA + MS Copilot prototype at Kotak Neo turned a 24-hour monthly manual bottleneck into a 1-hour automated workflow in 15 days.',
+        takeaways: [
+          'Pitch with a working prototype instead of a slide deck: demonstrating a live Excel VBA + MS Copilot workflow immediately proved ROI to senior leadership.',
+          'Start with the highest-friction recurring cycle: compressing a 24-hour monthly workflow down to 1 hour (96% faster) earned a dedicated HR Process Automation mandate.',
+          'Move from UAT to production in 15 days by keeping inputs aligned to existing Excel/Darwinbox exports so teams do not have to change upstream habits.'
+        ]
+      },
+      {
+        num: '02 · Architecture',
+        badgeClass: 'bg-sky-nb',
+        date: 'Oct 2026',
+        readTime: '4 min read',
+        title: "One Click, Nine Files: Engineering the Today's Joiner & Darwinbox Activation Pipeline",
+        summary: 'Inside M.01 — transforming a single PAN-India Offer Master into 1 dated folder, 5 Darwinbox CSVs, 4 stakeholder XLSX files, and 4 Outlook drafts without manual copy-paste.',
+        takeaways: [
+          'Treat the Offer Master as a single source of truth so every downstream file stays synchronized.',
+          'Automate both file formatting (5 Darwinbox CSVs + 4 stakeholder XLSX trackers) and communication (4 dynamic Outlook drafts) in one deterministic run.',
+          'Standardized folder naming and schema checks eliminate formatting rejections during Darwinbox bulk uploads.'
+        ]
+      },
+      {
+        num: '03 · Governance',
+        badgeClass: 'bg-yellow-nb',
+        date: 'Sep 2026',
+        readTime: '3 min read',
+        title: 'Preventing Payroll Surprises with Automated Absenteeism & LBC Controls',
+        summary: 'Pairing ageing-bucket absconding alerts, 3-day continuous absenteeism checks, and Ledger Balance Confirmation (LBC) syncs to protect payroll cut-offs.',
+        takeaways: [
+          'Catch attendance exceptions before payroll lock: M.02 (6d / 7–14d / >14d ageing) and M.03 (3+ continuous absent days) shift HR from reactive corrections to proactive alerts.',
+          'Dynamic TO/CC routing in Outlook ensures HRRMs, RHRs, Payroll, and Finance receive only the cases they own.',
+          'Automating LBC master-file sync (M.04) and Days-to-LWD urgency buckets (M.05) keeps exit clearances audit-ready.'
+        ]
+      },
+      {
+        num: '04 · Ownership',
+        badgeClass: 'bg-coral-nb',
+        date: 'Aug 2026',
+        readTime: '3 min read',
+        title: '1 of 5 Retained Out of 33: What High-Volume BFSI HR Operations Taught Me About Precision',
+        summary: 'Lessons from directing 100+ monthly West Zone retail banking hires at ICICI Bank with 100% TAT SLA adherence and zero audit discrepancies.',
+        takeaways: [
+          'High-volume onboarding (100+ monthly hires) succeeds on daily visibility: structured daily joining trackers prevent last-minute document misses.',
+          'Dual-system rigor across Oracle PeopleSoft HRIS and TALLINT HireCraft ATS builds the zero-discrepancy mindset required for BFSI audits.',
+          'Operational precision is the best foundation for automation — you can only automate cleanly what you deeply understand end-to-end.'
+        ]
+      }
+    ];
+
+    const WA_TEMPLATES = {
+      role: "Hi Easter, I came across your HR Operations & Process Automation portfolio. We'd love to discuss an HR Ops / HRIS Automation opportunity with you. Are you available for a quick call this week?",
+      portfolio: "Hi Easter, really impressed by the 7 production VBA + MS Copilot macros you built at Kotak Neo (24h/mo to 1h/mo). I'd love to connect and learn more about your HR automation architecture.",
+      network: "Hi Easter, great connecting! I work in HR / People Operations and really enjoyed reviewing your portfolio and field notes. Would love to stay in touch."
+    };
+
+    const CODE_SNIPPETS = {
+      js: `hrAnalytics.identify("easter-raj", {
+  role: "HR Operations & Process Automation",
+  location: "Mumbai, Maharashtra",
+  experience: "9+ Years Total (4.5+ Yrs BFSI HR Ops)",
+  orgs: ["Kotak Neo", "ICICI Bank", "Aadya Habitat", "Zipgrid"],
+  hris: ["Darwinbox", "Oracle PeopleSoft", "TALLINT HireCraft"],
+  automation: ["7 Live VBA Macros", "MS Copilot", "Outlook Auto-Drafts"],
+  benchmark: "24h/mo manual process compressed to 1h/mo (-96%)"
+});`,
+      json: `{
+  "id": "easter-raj",
+  "title": "HR Operations & Process Automation Specialist",
+  "location": "Mumbai, Maharashtra, India",
+  "experience": {
+    "total_years": "9+",
+    "bfsi_hr_ops_years": "4.5+"
+  },
+  "production_macros": 7,
+  "monthly_hours_saved": 23.1,
+  "cycle_time_reduction_pct": 96,
+  "hris_platforms": ["Darwinbox", "Oracle PeopleSoft", "TALLINT HireCraft"],
+  "education": "B.Com, Vivek College of Commerce, University of Mumbai (2017)",
+  "languages": ["English", "Hindi", "Tamil", "Marathi"]
+}`,
+      brief: `RECRUITER QUICK-BRIEF — EASTER RAJ
+------------------------------------------------------------
+Base:       Mumbai, Maharashtra | EN · HI · TA · MR
+Current:    Kotak Neo (Kotak Securities) — HR Ops & Automation
+Impact:     7 Live VBA + MS Copilot Macros | 24h → 1h/mo (-96%)
+Prior:      ICICI Bank — 1 of 5 retained out of 33 | 100+ hires/mo
+Platforms:  Darwinbox HRIS · Oracle PeopleSoft · HireCraft ATS
+Contact:    easterraj321@gmail.com | +91 9987973836`
+    };
+
+    const state = {
+      theme: 'light',
+      animationsPaused: false,
+      activeNode: 'SRC.01',
+      simRunning: false,
+      activeRoleIdx: 0,
+      macroCategory: 'all',
+      macroQuery: '',
+      macroScale: 1,
+      hourlyRate: 650,
+      sandboxTab: 'tree',
+      lens: 'all',
+      codeTab: 'js',
+      activeNoteIdx: 0,
+      waPreset: 'role',
+      cmdSelectedIdx: 0,
+      cmdFiltered: []
+    };
+
+    let macroChartInstance = null;
+    let simTimerIds = [];
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('opacity-0', 'translate-y-2');
+      el.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(el._t);
+      el._t = setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-2');
+        el.classList.remove('opacity-100', 'translate-y-0');
+      }, 2400);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (e) {
+        showToast('Unable to copy automatically');
+      }
+      document.body.removeChild(ta);
+    }
+
+    function setModalOpen(id, open) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.classList.toggle('hidden', !open);
+      const anyOpen = ['macroModal', 'noteModal', 'cvModal', 'cmdModal'].some(m => !document.getElementById(m).classList.contains('hidden'));
+      document.body.classList.toggle('overflow-hidden', anyOpen);
+    }
+
+    function applyTheme(theme) {
+      state.theme = theme;
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem('er_nb_theme', theme); } catch (e) {}
+      const icon = document.getElementById('themeIcon');
+      if (icon) {
+        icon.setAttribute('data-lucide', theme === 'dark' ? 'sun' : 'moon');
+        if (window.lucide) lucide.createIcons();
+      }
+      renderMacroChart();
+    }
+
+    function toggleMotion() {
+      state.animationsPaused = !state.animationsPaused;
+      document.body.classList.toggle('paused-motion', state.animationsPaused);
+      document.getElementById('motionLabel').textContent = state.animationsPaused
+        ? 'Signal: Paused — Resume animations'
+        : 'Signal: Live — Pause animations';
+      document.getElementById('motionDot').className = state.animationsPaused
+        ? 'w-2 h-2 rounded-full bg-[#FF8A5B]'
+        : 'w-2 h-2 rounded-full bg-[#C8FF3D]';
+      showToast(state.animationsPaused ? 'Animations paused' : 'Animations resumed');
+    }
+
+    function selectPipelineNode(nodeId) {
+      const node = PIPELINE_NODES[nodeId];
+      if (!node) return;
+      state.activeNode = nodeId;
+      document.querySelectorAll('.pipeline-node').forEach(btn => {
+        btn.classList.toggle('active-node', btn.dataset.node === nodeId);
+      });
+      document.getElementById('nodeInspectorBadge').textContent = node.badge;
+      document.getElementById('nodeInspectorTitle').textContent = node.title;
+      document.getElementById('nodeInspectorDesc').textContent = node.desc;
+    }
+
+    function runPipelineSimulation() {
+      simTimerIds.forEach(id => clearTimeout(id));
+      simTimerIds = [];
+      state.simRunning = true;
+
+      const sequence = ['SRC.01', 'SRC.02', 'SRC.03', 'ENG.00', 'DST.01', 'DST.02', 'DST.03'];
+      const logBox = document.getElementById('simLogOutput');
+      const statusTag = document.getElementById('simStatusTag');
+      const runLabel = document.getElementById('runSimLabel');
+      const clock = document.getElementById('simClock');
+
+      logBox.innerHTML = '';
+      statusTag.textContent = '● RUNNING';
+      statusTag.className = 'text-[#FFD43B]';
+      runLabel.textContent = 'Running...';
+      document.querySelectorAll('.pipe-line').forEach(p => p.classList.add('pipe-line-fast'));
+
+      sequence.forEach((id, idx) => {
+        const t = setTimeout(() => {
+          selectPipelineNode(id);
+          const sec = ((idx + 1) * 1.07).toFixed(1);
+          clock.textContent = `T+0${sec}s · Processing ${id}`;
+          const line = document.createElement('div');
+          line.innerHTML = `<span class="${id.startsWith('DST') ? 'text-[#C8FF3D]' : 'text-[#70E4FF]'}">${PIPELINE_NODES[id].log}</span>`;
+          logBox.appendChild(line);
+          if (logBox.children.length > 3) logBox.removeChild(logBox.firstChild);
+
+          if (idx === sequence.length - 1) {
+            state.simRunning = false;
+            statusTag.textContent = '● COMPLETE';
+            statusTag.className = 'text-[#C8FF3D]';
+            runLabel.textContent = 'Replay Run';
+            clock.textContent = 'T+07.5s · 24h/mo → 1h/mo (-96%)';
+            document.querySelectorAll('.pipe-line').forEach(p => p.classList.remove('pipe-line-fast'));
+          }
+        }, idx * 400);
+        simTimerIds.push(t);
+      });
+    }
+
+    function renderRoles() {
+      const tabsEl = document.getElementById('roleTabs');
+      tabsEl.innerHTML = ROLES.map((r, i) => {
+        const active = i === state.activeRoleIdx;
+        return `
+          <button type="button" role="tab" aria-selected="${active}" data-role-idx="${i}"
+            class="w-full text-left p-4 surface-card surface-card-interactive ${active ? 'bg-accent' : ''}">
+            <div class="flex items-center justify-between gap-2 text-[11px] font-mono-tech font-extrabold ${active ? 'text-[#111111]' : 'text-muted'}">
+              <span>0${i + 1} · ${r.period}</span>
+              ${active ? '<span>● ACTIVE</span>' : ''}
+            </div>
+            <div class="font-display font-bold text-base mt-1 ${active ? 'text-[#111111]' : ''}">${r.shortOrg}</div>
+            <div class="text-xs font-medium mt-0.5 line-clamp-1 ${active ? 'text-[#111111]/85' : 'text-secondary'}">${r.title}</div>
+          </button>
+        `;
+      }).join('');
+
+      const role = ROLES[state.activeRoleIdx];
+      document.getElementById('roleDetailPanel').innerHTML = `
+        <div class="flex flex-wrap items-start justify-between gap-3 pb-5 border-b-2" style="border-color: var(--border);">
+          <div>
+            <div class="text-xs font-mono-tech font-extrabold text-muted">${role.period} · ${role.location}</div>
+            <h3 class="font-display text-2xl sm:text-3xl font-bold mt-1">${role.org}</h3>
+            <div class="text-sm sm:text-base font-bold text-secondary mt-0.5">${role.title}</div>
+          </div>
+          <span class="px-3 py-1 text-[11px] font-mono-tech font-extrabold bg-yellow-nb rounded">${role.tags}</span>
+        </div>
+
+        <div class="flex flex-wrap gap-1.5 my-5 font-mono-tech text-[10px] font-extrabold">
+          ${role.chips.map(c => `<span class="px-2.5 py-1 border-2 rounded" style="border-color: var(--border); background: var(--bg);">${c}</span>`).join('')}
+        </div>
+
+        <p class="text-sm sm:text-base text-secondary leading-relaxed font-medium mb-5">${role.summary}</p>
+
+        <ul class="space-y-3 mb-6">
+          ${role.bullets.map(b => `
+            <li class="flex items-start gap-2.5 text-sm text-secondary leading-relaxed font-medium">
+              <span class="w-2.5 h-2.5 bg-accent mt-1.5 shrink-0" style="border: 1.5px solid #111111;"></span>
+              <span>${b}</span>
+            </li>
+          `).join('')}
+        </ul>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-5 border-t-2" style="border-color: var(--border);">
+          ${role.metrics.map(m => `
+            <div class="p-3.5 ${m.bg} rounded" style="box-shadow: 3px 3px 0px #111111;">
+              <div class="text-[10px] font-mono-tech font-extrabold uppercase opacity-80">${m.label}</div>
+              <div class="font-display text-base font-bold mt-1">${m.value}</div>
+            </div>
+          `).join('')}
+        </div>
+      `;
+
+      tabsEl.querySelectorAll('[data-role-idx]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.activeRoleIdx = Number(btn.dataset.roleIdx);
+          renderRoles();
+        });
+      });
+    }
+
+    const MACRO_CATEGORIES = [
+      { id: 'all', label: 'All (7)' },
+      { id: 'onboarding', label: 'Onboarding (1)' },
+      { id: 'attendance', label: 'Attendance & Payroll (2)' },
+      { id: 'exit', label: 'Exit & LBC (2)' },
+      { id: 'compliance', label: 'Compliance & Parity (2)' }
+    ];
+
+    function formatInrCompact(amount) {
+      if (amount >= 100000) return `₹${(amount / 100000).toFixed(2)}L`;
+      return `₹${Math.round(amount).toLocaleString('en-IN')}`;
+    }
+
+    function renderMacroFilters() {
+      const container = document.getElementById('macroFilters');
+      container.innerHTML = MACRO_CATEGORIES.map(cat => {
+        const active = state.macroCategory === cat.id;
+        return `
+          <button type="button" data-cat="${cat.id}"
+            class="px-3.5 py-2 brutal-btn text-xs font-mono-tech font-extrabold ${active ? 'bg-accent' : ''}"
+            style="${active ? '' : 'background: var(--bg-elev);'}">
+            ${cat.label}
+          </button>
+        `;
+      }).join('');
+
+      container.querySelectorAll('[data-cat]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.macroCategory = btn.dataset.cat;
+          renderMacroFilters();
+          renderMacros();
+        });
+      });
+    }
+
+    function renderMacros() {
+      const q = state.macroQuery.trim().toLowerCase();
+      const filtered = MACROS.filter(m => {
+        const catOk = state.macroCategory === 'all' || m.category === state.macroCategory;
+        const qOk = !q || `${m.id} ${m.name} ${m.tags} ${m.output} ${m.categoryLabel}`.toLowerCase().includes(q);
+        return catOk && qOk;
+      });
+
+      const scale = state.macroScale;
+      const totalMonthly = MACROS.reduce((sum, m) => sum + m.hours, 0) * scale;
+      const totalAnnual = totalMonthly * 12;
+      const annualInr = totalAnnual * state.hourlyRate;
+
+      document.getElementById('scaleBadge').textContent = `${scale.toFixed(1)}x Scale`;
+      document.getElementById('rateBadge').textContent = `₹${state.hourlyRate.toLocaleString('en-IN')} / hr`;
+      document.getElementById('monthlySavedVal').textContent = `${totalMonthly.toFixed(1)}h`;
+      document.getElementById('annualSavedVal').textContent = `${totalAnnual.toFixed(1)}h`;
+      document.getElementById('annualValueVal').textContent = formatInrCompact(annualInr);
+      document.getElementById('telemetryThroughput').textContent = `${totalMonthly.toFixed(1)}h saved/mo`;
+      document.getElementById('chartScaleNote').textContent = `Showing ${scale.toFixed(1)}x scale · ${totalMonthly.toFixed(1)}h/mo saved (${formatInrCompact(annualInr)}/yr capacity)`;
+
+      const grid = document.getElementById('macroGrid');
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="md:col-span-2 surface-card p-8 text-center font-medium text-secondary">
+            No macros match "<strong>${q}</strong>". Clear the search filter to view all 7 production macros.
+          </div>
+        `;
+        return;
+      }
+
+      let html = filtered.map(m => {
+        const scaledHrs = (m.hours * scale).toFixed(1);
+        const badgeCls = CAT_BADGE_CLASS[m.category] || 'bg-accent';
+        return `
+          <button type="button" data-macro-id="${m.id}" class="surface-card surface-card-interactive p-5 sm:p-6 text-left flex flex-col justify-between gap-4">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 ${badgeCls} rounded font-mono-tech text-xs font-extrabold">${m.id} · ${m.categoryLabel}</span>
+                <span class="px-2 py-0.5 bg-[#111111] text-[#C8FF3D] rounded font-mono-tech text-xs font-extrabold">-${scaledHrs}h / mo</span>
+              </div>
+              <h3 class="font-display text-lg font-bold leading-snug">${m.name}</h3>
+              <div class="text-xs font-mono-tech font-semibold text-muted mt-1.5">${m.tags}</div>
+            </div>
+            <div class="pt-3.5 border-t-2 flex items-center justify-between gap-3" style="border-color: var(--border-subtle);">
+              <div class="text-xs text-secondary font-medium"><strong class="text-current font-bold">Output:</strong> ${m.output}</div>
+              <span class="text-xs font-mono-tech font-extrabold underline decoration-2 shrink-0">Inspect →</span>
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      if (filtered.length % 2 === 1) {
+        const filteredMonthly = filtered.reduce((s, m) => s + m.hours, 0) * scale;
+        const fteDays = (filteredMonthly * 12 / 8).toFixed(1);
+        html += `
+          <div class="surface-card p-5 sm:p-6 flex flex-col justify-between gap-4" style="background: #111111; color: #F4F1E8;">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 bg-[#C8FF3D] text-[#111111] rounded font-mono-tech text-xs font-extrabold">TOTAL IMPACT</span>
+                <span class="font-mono-tech text-xs text-[#FFD43B] font-extrabold">${scale.toFixed(1)}x SCALE</span>
+              </div>
+              <h3 class="font-display text-xl font-bold text-[#F4F1E8]">Combined Operational Velocity</h3>
+              <p class="text-xs sm:text-sm text-neutral-300 mt-1.5 leading-relaxed">
+                Across ${filtered.length === 7 ? 'all 7 production VBA + MS Copilot macros' : `these ${filtered.length} selected macro(s)`}, manual HR operations compress by <strong class="text-[#C8FF3D]">96%</strong> (24h/mo baseline → ~1h/mo) with zero formatting errors.
+              </p>
+            </div>
+            <div class="grid grid-cols-2 gap-3 pt-3.5 border-t-2 border-neutral-700">
+              <div>
+                <div class="text-[10px] font-mono-tech text-neutral-400 uppercase font-bold">Annual Hours Saved</div>
+                <div class="font-display text-2xl font-bold text-[#C8FF3D]">${(filteredMonthly * 12).toFixed(1)}h</div>
+              </div>
+              <div>
+                <div class="text-[10px] font-mono-tech text-neutral-400 uppercase font-bold">Workdays Reclaimed</div>
+                <div class="font-display text-2xl font-bold text-[#FFD43B]">${fteDays} days/yr</div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      grid.innerHTML = html;
+      grid.querySelectorAll('[data-macro-id]').forEach(btn => {
+        btn.addEventListener('click', () => openMacroModal(btn.dataset.macroId));
+      });
+      renderMacroChart();
+    }
+
+    function renderSandbox() {
+      document.getElementById('sandboxOutput').textContent = SANDBOX_OUTPUTS[state.sandboxTab];
+      document.querySelectorAll('.sb-tab-btn').forEach(btn => {
+        const active = btn.dataset.sbTab === state.sandboxTab;
+        btn.className = active
+          ? 'sb-tab-btn px-2.5 py-1.5 brutal-btn bg-accent font-extrabold'
+          : 'sb-tab-btn px-2.5 py-1.5 brutal-btn font-bold';
+        btn.style.cssText = active ? '' : 'background: var(--bg-elev);';
+      });
+    }
+
+    function runSandboxDemo() {
+      const badge = document.getElementById('sandboxRunBadge');
+      const out = document.getElementById('sandboxOutput');
+      const label = document.getElementById('runSandboxLabel');
+      label.textContent = 'Generating...';
+      badge.textContent = '● Executing M.01...';
+      out.textContent = `[0.0s] Reading OFFER_MASTER.XLSX (3 synthetic demo rows)...\n[0.3s] Validating mandatory Darwinbox columns...\n[0.6s] Splitting 5 CSVs + 4 Stakeholder XLSX + 4 Outlook drafts...`;
+      setTimeout(() => {
+        state.sandboxTab = 'tree';
+        renderSandbox();
+        badge.textContent = '● 9 files + 4 drafts ready (0.8s)';
+        label.textContent = 'Re-run M.01 Pack';
+        showToast('M.01 generated 5 CSVs + 4 XLSX + 4 Outlook drafts!');
+      }, 650);
+    }
+
+    function downloadDemoCsv() {
+      const blob = new Blob([SANDBOX_OUTPUTS.csv], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = '01_Darwinbox_Employee_Master_Demo.csv';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      showToast('Exported 01_Darwinbox_Employee_Master_Demo.csv');
+    }
+
+    function renderMacroChart() {
+      const canvas = document.getElementById('macroChart');
+      if (!canvas || !window.Chart) return;
+      const isDark = state.theme === 'dark';
+      const labels = MACROS.map(m => `${m.id} · ${m.categoryLabel}`);
+      const manualData = MACROS.map(m => Number(((m.hours + m.autoHours) * state.macroScale).toFixed(2)));
+      const autoData = MACROS.map(m => Number((m.autoHours * state.macroScale).toFixed(2)));
+
+      const textColor = isDark ? '#F4F1E8' : '#111111';
+      const gridColor = isDark ? 'rgba(244, 241, 232, 0.14)' : 'rgba(17, 17, 17, 0.12)';
+      const borderColor = isDark ? '#F4F1E8' : '#111111';
+      const manualColor = '#FFD43B';
+      const autoColor = '#C8FF3D';
+
+      if (macroChartInstance) {
+        macroChartInstance.data.datasets[0].data = manualData;
+        macroChartInstance.data.datasets[1].data = autoData;
+        macroChartInstance.data.datasets[0].borderColor = borderColor;
+        macroChartInstance.data.datasets[1].borderColor = borderColor;
+        macroChartInstance.options.scales.x.ticks.color = textColor;
+        macroChartInstance.options.scales.y.ticks.color = textColor;
+        macroChartInstance.options.scales.x.grid.color = gridColor;
+        macroChartInstance.options.plugins.legend.labels.color = textColor;
+        macroChartInstance.update();
+        return;
+      }
+
+      macroChartInstance = new Chart(canvas.getContext('2d'), {
+        type: 'bar',
+        data: {
+          labels,
+          datasets: [
+            {
+              label: 'Before: Manual Hours/mo',
+              data: manualData,
+              backgroundColor: manualColor,
+              borderColor: borderColor,
+              borderWidth: 2,
+              borderRadius: 3,
+              maxBarThickness: 16
+            },
+            {
+              label: 'After: Automated Hours/mo',
+              data: autoData,
+              backgroundColor: autoColor,
+              borderColor: borderColor,
+              borderWidth: 2,
+              borderRadius: 3,
+              maxBarThickness: 16
+            }
+          ]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              display: true,
+              position: 'top',
+              align: 'end',
+              labels: { color: textColor, font: { family: 'JetBrains Mono', size: 11, weight: 'bold' }, boxWidth: 14 }
+            },
+            tooltip: {
+              callbacks: {
+                title: (items) => MACROS[items[0].dataIndex].name,
+                label: (ctx) => ` ${ctx.dataset.label}: ${ctx.parsed.x}h`
+              }
+            }
+          },
+          scales: {
+            x: {
+              beginAtZero: true,
+              grid: { color: gridColor },
+              ticks: { color: textColor, font: { family: 'JetBrains Mono', size: 11, weight: 'bold' } }
+            },
+            y: {
+              grid: { display: false },
+              ticks: { color: textColor, font: { family: 'JetBrains Mono', size: 11, weight: 'bold' } }
+            }
+          }
+        }
+      });
+    }
+
+    function openMacroModal(macroId) {
+      const m = MACROS.find(x => x.id === macroId);
+      if (!m) return;
+      const scaled = (m.hours * state.macroScale).toFixed(1);
+      const badgeCls = CAT_BADGE_CLASS[m.category] || 'bg-accent';
+      document.getElementById('macroModalBody').innerHTML = `
+        <div class="flex flex-wrap items-center gap-2 mb-3">
+          <span class="px-2.5 py-1 ${badgeCls} rounded font-mono-tech text-xs font-extrabold">${m.id} · ${m.categoryLabel}</span>
+          <span class="px-2.5 py-1 bg-[#111111] text-[#C8FF3D] rounded font-mono-tech text-xs font-extrabold">Saves ${scaled}h / mo (${(scaled * 12).toFixed(1)}h / yr)</span>
+        </div>
+        <h3 id="macroModalTitle" class="font-display text-2xl font-bold leading-snug">${m.name}</h3>
+        <div class="text-xs font-mono-tech font-bold text-muted mt-1 mb-5">${m.tags}</div>
+
+        <div class="space-y-3.5 text-sm">
+          <div class="p-4 border-2 rounded" style="border-color: var(--border); background: var(--bg-elev);">
+            <div class="text-[11px] font-mono-tech font-extrabold uppercase mb-1">1. Input Stream</div>
+            <div class="text-secondary font-medium">${m.input}</div>
+          </div>
+          <div class="p-4 border-2 rounded" style="border-color: var(--border); background: var(--bg-elev);">
+            <div class="text-[11px] font-mono-tech font-extrabold uppercase mb-1">2. VBA + MS Copilot Logic</div>
+            <div class="text-secondary font-medium leading-relaxed">${m.logic}</div>
+          </div>
+          <div class="p-4 border-2 rounded" style="border-color: var(--border); background: var(--bg-elev);">
+            <div class="text-[11px] font-mono-tech font-extrabold uppercase mb-1">3. Production Output</div>
+            <div class="font-bold">${m.output}</div>
+          </div>
+          <div class="p-4 bg-accent rounded" style="box-shadow: 3px 3px 0px #111111;">
+            <div class="text-[11px] font-mono-tech font-extrabold uppercase mb-1">4. Governance Safeguard</div>
+            <div class="text-sm font-semibold leading-relaxed">${m.safeguard}</div>
+          </div>
+        </div>
+      `;
+      setModalOpen('macroModal', true);
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function applyLens(lens) {
+      state.lens = lens;
+      document.getElementById('lensBannerText').textContent = LENS_COPY[lens] || LENS_COPY.all;
+      document.querySelectorAll('.lens-btn').forEach(btn => {
+        const active = btn.dataset.lens === lens;
+        btn.className = active
+          ? 'lens-btn px-3 py-1.5 brutal-btn bg-accent font-extrabold'
+          : 'lens-btn px-3 py-1.5 brutal-btn font-bold';
+        btn.style.cssText = active ? '' : 'background: var(--bg-elev);';
+      });
+      document.querySelectorAll('.discipline-card').forEach(card => {
+        const d = card.dataset.discipline;
+        card.classList.toggle('lens-highlighted', lens !== 'all' && d === lens);
+        card.classList.toggle('lens-dimmed', lens !== 'all' && d !== lens);
+      });
+    }
+
+    function renderCodeConsole() {
+      document.getElementById('codeConsoleOutput').textContent = CODE_SNIPPETS[state.codeTab];
+      document.querySelectorAll('.code-tab-btn').forEach(btn => {
+        const active = btn.dataset.codeTab === state.codeTab;
+        btn.className = `code-tab-btn px-2.5 py-1 rounded transition-colors ${active ? 'bg-[#C8FF3D] text-[#111111] font-extrabold' : 'text-neutral-300 hover:text-white font-bold'}`;
+      });
+    }
+
+    function renderNotes() {
+      const grid = document.getElementById('notesGrid');
+      grid.innerHTML = FIELD_NOTES.map((n, idx) => `
+        <button type="button" data-note-idx="${idx}" class="surface-card surface-card-interactive p-6 text-left flex flex-col justify-between gap-4">
+          <div>
+            <div class="flex items-center justify-between gap-2 text-[11px] font-mono-tech mb-3">
+              <span class="px-2 py-0.5 ${n.badgeClass} rounded font-extrabold">${n.num}</span>
+              <span class="font-bold text-muted">${n.date} · ${n.readTime}</span>
+            </div>
+            <h3 class="font-display text-lg font-bold leading-snug">${n.title}</h3>
+            <p class="text-sm text-secondary font-medium mt-2 leading-relaxed">${n.summary}</p>
+          </div>
+          <div class="text-xs font-mono-tech font-extrabold underline decoration-2 pt-3 border-t-2" style="border-color: var(--border-subtle);">
+            Read note →
+          </div>
+        </button>
+      `).join('');
+
+      grid.querySelectorAll('[data-note-idx]').forEach(btn => {
+        btn.addEventListener('click', () => openNoteModal(Number(btn.dataset.noteIdx)));
+      });
+    }
+
+    function openNoteModal(idx) {
+      state.activeNoteIdx = (idx + FIELD_NOTES.length) % FIELD_NOTES.length;
+      const n = FIELD_NOTES[state.activeNoteIdx];
+      document.getElementById('noteModalBody').innerHTML = `
+        <div class="flex items-center gap-2 text-xs font-mono-tech mb-3">
+          <span class="px-2 py-0.5 ${n.badgeClass} rounded font-extrabold">${n.num}</span>
+          <span class="font-bold text-muted">· ${n.date} · ${n.readTime}</span>
+        </div>
+        <h3 id="noteModalTitle" class="font-display text-2xl font-bold leading-tight">${n.title}</h3>
+        <p class="text-sm sm:text-base text-secondary font-medium mt-3 leading-relaxed">${n.summary}</p>
+        <div class="mt-6 space-y-3">
+          <div class="text-xs font-mono-tech font-extrabold uppercase tracking-wider">Operational Takeaways</div>
+          ${n.takeaways.map((t, i) => `
+            <div class="p-4 border-2 rounded text-sm text-secondary font-medium leading-relaxed flex gap-3" style="border-color: var(--border); background: var(--bg-elev);">
+              <span class="px-2 py-0.5 h-fit bg-accent rounded font-mono-tech text-xs font-extrabold">0${i + 1}</span>
+              <span>${t}</span>
+            </div>
+          `).join('')}
+        </div>
+      `;
+      setModalOpen('noteModal', true);
+    }
+
+    function buildAtsResumeHtml() {
+      return `
+        <div style="border-bottom: 2px solid #0f172a; padding-bottom: 12px; margin-bottom: 16px;">
+          <h1 style="font-size: 22px; font-weight: 800; margin: 0; letter-spacing: -0.02em; color: #0f172a;">EASTER RAJ</h1>
+          <div style="font-size: 13px; font-weight: 600; color: #0f766e; margin-top: 2px;">HR Operations &amp; Process Automation Specialist</div>
+          <div style="font-size: 11px; color: #475569; margin-top: 6px;">
+            Mumbai, Maharashtra · +91 9987973836 · easterraj321@gmail.com · linkedin.com/in/easter-raj-00348b142
+          </div>
+        </div>
+
+        <div style="margin-bottom: 14px;">
+          <h2 style="font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #0f766e; margin: 0 0 6px 0;">Professional Summary</h2>
+          <p style="margin: 0; font-size: 12px; color: #1e293b;">
+            HR Operations &amp; Process Automation Specialist with 9+ years of total operational experience (4.5+ years in BFSI HR Operations). Proven track record engineering Excel VBA + MS Copilot automations (7 live production macros, 96% cycle-time reduction from 24h/mo to 1h/mo), governing Darwinbox &amp; Oracle PeopleSoft HRIS, and maintaining 100% onboarding TAT SLAs with zero audit discrepancies.
+          </p>
+        </div>
+
+        <div style="margin-bottom: 14px;">
+          <h2 style="font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #0f766e; margin: 0 0 8px 0;">Experience</h2>
+          ${ROLES.map(r => `
+            <div style="margin-bottom: 12px;">
+              <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px;">
+                <strong style="font-size: 13px; color: #0f172a;">${r.org}</strong>
+                <span style="font-size: 11px; color: #475569;">${r.period}</span>
+              </div>
+              <div style="font-size: 12px; font-weight: 600; color: #334155; margin-bottom: 4px;">${r.title} · ${r.location}</div>
+              <ul style="margin: 0; padding-left: 16px; font-size: 12px; color: #1e293b;">
+                ${r.bullets.map(b => `<li style="margin-bottom: 3px;">${b}</li>`).join('')}
+              </ul>
+            </div>
+          `).join('')}
+        </div>
+
+        <div style="margin-bottom: 14px;">
+          <h2 style="font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #0f766e; margin: 0 0 6px 0;">7 Live Production HR Automation Macros (Kotak Neo)</h2>
+          <ul style="margin: 0; padding-left: 16px; font-size: 12px; color: #1e293b;">
+            ${MACROS.map(m => `<li style="margin-bottom: 3px;"><strong>${m.id} — ${m.name} (-${m.hours}h/mo):</strong> ${m.output}</li>`).join('')}
+          </ul>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; border-top: 1px solid #cbd5e1; padding-top: 10px;">
+          <div>
+            <h2 style="font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #0f766e; margin: 0 0 4px 0;">Education</h2>
+            <div style="font-size: 12px; font-weight: 700; color: #0f172a;">Bachelor of Commerce (B.Com)</div>
+            <div style="font-size: 11px; color: #475569;">Vivek College of Commerce, University of Mumbai (April 2017)</div>
+          </div>
+          <div>
+            <h2 style="font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #0f766e; margin: 0 0 4px 0;">Core Stack &amp; Languages</h2>
+            <div style="font-size: 11px; color: #1e293b;"><strong>Tools:</strong> Excel VBA, MS Copilot, Darwinbox HRIS, Oracle PeopleSoft, TALLINT HireCraft, Outlook Auto-Drafts</div>
+            <div style="font-size: 11px; color: #475569; margin-top: 2px;"><strong>Languages:</strong> English, Hindi, Tamil, Marathi</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function buildPlainTextResume() {
+      return `EASTER RAJ
+HR Operations & Process Automation Specialist
+Mumbai, Maharashtra | +91 9987973836 | easterraj321@gmail.com | https://www.linkedin.com/in/easter-raj-00348b142/
+
+SUMMARY
+9+ years total operational experience (4.5+ yrs BFSI HR Ops). 7 live production Excel VBA + MS Copilot macros at Kotak Neo compressing a 24h/mo workflow to 1h/mo (-96%). Darwinbox & Oracle PeopleSoft HRIS governance with 100% onboarding TAT SLA and zero audit discrepancies.
+
+EXPERIENCE
+${ROLES.map(r => `${r.org} — ${r.title} (${r.period}, ${r.location})\n${r.bullets.map(b => `- ${b}`).join('\n')}`).join('\n\n')}
+
+7 PRODUCTION MACROS (KOTAK NEO)
+${MACROS.map(m => `- ${m.id} (${m.hours}h/mo): ${m.name} -> ${m.output}`).join('\n')}
+
+EDUCATION
+Bachelor of Commerce (B.Com) — Vivek College of Commerce, University of Mumbai (April 2017)
+
+LANGUAGES
+English, Hindi, Tamil, Marathi`;
+    }
+
+    function downloadDocResume() {
+      const docContent = `<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40"><head><meta charset="utf-8"><title>Easter_Raj_Resume_2026</title></head><body style="font-family: Calibri, Arial, sans-serif;">${buildAtsResumeHtml()}</body></html>`;
+      const blob = new Blob([docContent], { type: 'application/msword' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Easter_Raj_Resume_2026.doc';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      showToast('Downloaded Easter_Raj_Resume_2026.doc');
+    }
+
+    function openCvModal() {
+      const html = buildAtsResumeHtml();
+      document.getElementById('cvPreviewContent').innerHTML = html;
+      document.getElementById('printCvSheet').innerHTML = html;
+      setModalOpen('cvModal', true);
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function printCv() {
+      document.getElementById('printCvSheet').innerHTML = buildAtsResumeHtml();
+      window.print();
+    }
+
+    function setWaPreset(presetKey) {
+      state.waPreset = presetKey;
+      const input = document.getElementById('waMessageInput');
+      input.value = WA_TEMPLATES[presetKey] || WA_TEMPLATES.role;
+      syncWaLink();
+      document.querySelectorAll('.wa-preset-btn').forEach(btn => {
+        const active = btn.dataset.waPreset === presetKey;
+        btn.className = active
+          ? 'wa-preset-btn px-3 py-1.5 brutal-btn bg-accent text-xs font-mono-tech font-extrabold'
+          : 'wa-preset-btn px-3 py-1.5 brutal-btn text-xs font-mono-tech font-bold';
+        btn.style.cssText = active ? '' : 'background: var(--bg-elev);';
+      });
+    }
+
+    function syncWaLink() {
+      const msg = document.getElementById('waMessageInput').value.trim();
+      const url = msg
+        ? `https://wa.me/919987973836?text=${encodeURIComponent(msg)}`
+        : 'https://wa.me/919987973836';
+      document.getElementById('waLaunchLink').href = url;
+    }
+
+    const CMD_ITEMS = [
+      { label: 'Jump to 01 · Selected Work & Career Architecture', group: 'Navigate', action: () => { location.hash = '#work'; } },
+      { label: 'Jump to 02 · 7 Production Macros & ROI Simulator', group: 'Navigate', action: () => { location.hash = '#macros'; } },
+      { label: 'Test-Drive M.01 Live Macro Sandbox (9-File Pack)', group: 'Sandbox', action: () => { location.hash = '#sandbox'; runSandboxDemo(); } },
+      { label: 'Jump to 03 · About, Role-Fit Lens & identify()', group: 'Navigate', action: () => { location.hash = '#about'; } },
+      { label: 'Jump to 04 · Field Notes', group: 'Navigate', action: () => { location.hash = '#notes'; } },
+      { label: 'Jump to 05 · Contact & WhatsApp Composer', group: 'Navigate', action: () => { location.hash = '#contact'; } },
+      { label: 'Run Live Hero Pipeline Simulation', group: 'Action', action: () => { location.hash = '#top'; runPipelineSimulation(); } },
+      { label: 'Open ATS Resume Preview (DOC / PDF)', group: 'Action', action: () => openCvModal() },
+      { label: 'Download Easter_Raj_Resume_2026.doc', group: 'Action', action: () => downloadDocResume() },
+      { label: 'Copy Email (easterraj321@gmail.com)', group: 'Action', action: () => copyText('easterraj321@gmail.com', 'Email copied!') },
+      { label: 'Toggle Light / Dark Neo-Brutalism Theme', group: 'Action', action: () => applyTheme(state.theme === 'dark' ? 'light' : 'dark') },
+      ...MACROS.map(m => ({
+        label: `Inspect ${m.id}: ${m.name}`,
+        group: 'Macro',
+        action: () => openMacroModal(m.id)
+      }))
+    ];
+
+    function openCmdModal() {
+      setModalOpen('cmdModal', true);
+      const input = document.getElementById('cmdInput');
+      input.value = '';
+      state.cmdSelectedIdx = 0;
+      renderCmdList('');
+      setTimeout(() => input.focus(), 30);
+    }
+
+    function renderCmdList(query) {
+      const q = query.trim().toLowerCase();
+      state.cmdFiltered = CMD_ITEMS.filter(item => !q || item.label.toLowerCase().includes(q) || item.group.toLowerCase().includes(q));
+      if (state.cmdSelectedIdx >= state.cmdFiltered.length) state.cmdSelectedIdx = 0;
+      const list = document.getElementById('cmdList');
+      if (state.cmdFiltered.length === 0) {
+        list.innerHTML = '<div class="p-4 text-xs font-mono-tech text-muted text-center">No matching commands.</div>';
+        return;
+      }
+      list.innerHTML = state.cmdFiltered.map((item, idx) => `
+        <button type="button" data-cmd-idx="${idx}" class="cmd-item ${idx === state.cmdSelectedIdx ? 'cmd-selected' : ''} w-full text-left px-3 py-2.5 rounded flex items-center justify-between gap-3 text-sm font-medium transition-colors">
+          <span class="truncate">${item.label}</span>
+          <span class="text-[10px] font-mono-tech font-extrabold uppercase shrink-0">${item.group}</span>
+        </button>
+      `).join('');
+      list.querySelectorAll('[data-cmd-idx]').forEach((btn, i) => {
+        btn.addEventListener('click', () => executeCmd(i));
+      });
+    }
+
+    function executeCmd(idx) {
+      const item = state.cmdFiltered[idx];
+      if (!item) return;
+      setModalOpen('cmdModal', false);
+      item.action();
+    }
+
+    function updateTelemetry() {
+      const scrollTop = window.scrollY || document.documentElement.scrollTop;
+      const docHeight = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const pct = Math.min(100, Math.max(0, Math.round((scrollTop / docHeight) * 100)));
+      document.getElementById('scrollProgressBar').style.width = `${pct}%`;
+      document.getElementById('telemetryScroll').textContent = `${String(pct).padStart(3, '0')} / 100`;
+
+      const sections = [
+        { id: 'contact', label: '05 — Contact & CV' },
+        { id: 'notes', label: '04 — Field Notes' },
+        { id: 'about', label: '03 — About & Stack' },
+        { id: 'macros', label: '02 — 7 Macros' },
+        { id: 'work', label: '01 — Selected Work' }
+      ];
+      let current = '00 — Overview';
+      let activeId = '';
+      for (const s of sections) {
+        const el = document.getElementById(s.id);
+        if (el && el.getBoundingClientRect().top <= 180) {
+          current = s.label;
+          activeId = s.id;
+          break;
+        }
+      }
+      document.getElementById('telemetrySection').textContent = current;
+      document.querySelectorAll('.nav-link[data-nav-id]').forEach(link => {
+        link.classList.toggle('nav-active', link.dataset.navId === activeId);
+      });
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      try {
+        const savedTheme = localStorage.getItem('er_nb_theme');
+        if (savedTheme === 'light' || savedTheme === 'dark') state.theme = savedTheme;
+      } catch (e) {}
+
+      applyTheme(state.theme);
+      renderRoles();
+      renderMacroFilters();
+      renderMacros();
+      renderSandbox();
+      applyLens('all');
+      renderCodeConsole();
+      renderNotes();
+      setWaPreset('role');
+      document.getElementById('printCvSheet').innerHTML = buildAtsResumeHtml();
+      updateTelemetry();
+      if (window.lucide) lucide.createIcons();
+
+      document.querySelectorAll('.pipeline-node').forEach(btn => {
+        btn.addEventListener('click', () => selectPipelineNode(btn.dataset.node));
+      });
+      document.getElementById('runSimBtn').addEventListener('click', runPipelineSimulation);
+
+      document.getElementById('themeToggleBtn').addEventListener('click', () => {
+        applyTheme(state.theme === 'dark' ? 'light' : 'dark');
+      });
+      document.getElementById('toggleMotionBtn').addEventListener('click', toggleMotion);
+
+      document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+        document.getElementById('mobileMenu').classList.toggle('hidden');
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach(a => {
+        a.addEventListener('click', () => document.getElementById('mobileMenu').classList.add('hidden'));
+      });
+
+      document.getElementById('scaleSlider').addEventListener('input', (e) => {
+        state.macroScale = parseFloat(e.target.value) || 1;
+        renderMacros();
+      });
+      document.getElementById('rateSlider').addEventListener('input', (e) => {
+        state.hourlyRate = parseInt(e.target.value, 10) || 650;
+        renderMacros();
+      });
+      document.getElementById('macroSearchInput').addEventListener('input', (e) => {
+        state.macroQuery = e.target.value;
+        renderMacros();
+      });
+
+      document.querySelectorAll('.sb-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.sandboxTab = btn.dataset.sbTab;
+          renderSandbox();
+        });
+      });
+      document.getElementById('runSandboxBtn').addEventListener('click', runSandboxDemo);
+      document.getElementById('downloadDemoCsvBtn').addEventListener('click', downloadDemoCsv);
+
+      document.querySelectorAll('.lens-btn').forEach(btn => {
+        btn.addEventListener('click', () => applyLens(btn.dataset.lens));
+      });
+
+      document.querySelectorAll('.code-tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.codeTab = btn.dataset.codeTab;
+          renderCodeConsole();
+        });
+      });
+      document.getElementById('copyCodeBtn').addEventListener('click', () => {
+        copyText(CODE_SNIPPETS[state.codeTab], 'Copied profile snippet!');
+      });
+
+      ['headerCvBtn', 'heroCvBtn', 'mobileCvBtn', 'contactPreviewCvBtn', 'footerCvBtn'].forEach(id => {
+        document.getElementById(id).addEventListener('click', () => {
+          document.getElementById('mobileMenu').classList.add('hidden');
+          openCvModal();
+        });
+      });
+      document.getElementById('contactDocBtn').addEventListener('click', downloadDocResume);
+      document.getElementById('modalDocCvBtn').addEventListener('click', downloadDocResume);
+      document.getElementById('contactPrintBtn').addEventListener('click', printCv);
+      document.getElementById('modalPrintCvBtn').addEventListener('click', printCv);
+      document.getElementById('modalCopyCvBtn').addEventListener('click', () => {
+        copyText(buildPlainTextResume(), 'Copied plain-text ATS resume!');
+      });
+
+      document.getElementById('copyEmailBtn').addEventListener('click', () => copyText('easterraj321@gmail.com', 'Email copied to clipboard!'));
+      document.getElementById('copyPhoneBtn').addEventListener('click', () => copyText('+91 9987973836', 'Phone number copied!'));
+      document.querySelectorAll('.wa-preset-btn').forEach(btn => {
+        btn.addEventListener('click', () => setWaPreset(btn.dataset.waPreset));
+      });
+      document.getElementById('waMessageInput').addEventListener('input', syncWaLink);
+      document.getElementById('copyWaTextBtn').addEventListener('click', () => {
+        copyText(document.getElementById('waMessageInput').value, 'WhatsApp message copied!');
+      });
+
+      document.getElementById('closeMacroModal').addEventListener('click', () => setModalOpen('macroModal', false));
+      document.getElementById('closeNoteModal').addEventListener('click', () => setModalOpen('noteModal', false));
+      document.getElementById('closeCvModal').addEventListener('click', () => setModalOpen('cvModal', false));
+      document.getElementById('closeCmdBtn').addEventListener('click', () => setModalOpen('cmdModal', false));
+
+      document.getElementById('prevNoteBtn').addEventListener('click', () => openNoteModal(state.activeNoteIdx - 1));
+      document.getElementById('nextNoteBtn').addEventListener('click', () => openNoteModal(state.activeNoteIdx + 1));
+
+      ['macroModal', 'noteModal', 'cvModal', 'cmdModal'].forEach(id => {
+        const el = document.getElementById(id);
+        el.addEventListener('click', (e) => {
+          if (e.target === el) setModalOpen(id, false);
+        });
+      });
+
+      document.getElementById('openCmdBtn').addEventListener('click', openCmdModal);
+      document.getElementById('mobileCmdBtn').addEventListener('click', () => {
+        document.getElementById('mobileMenu').classList.add('hidden');
+        openCmdModal();
+      });
+
+      const cmdInput = document.getElementById('cmdInput');
+      cmdInput.addEventListener('input', (e) => {
+        state.cmdSelectedIdx = 0;
+        renderCmdList(e.target.value);
+      });
+      cmdInput.addEventListener('keydown', (e) => {
+        if (!state.cmdFiltered.length) return;
+        if (e.key === 'ArrowDown') {
+          e.preventDefault();
+          state.cmdSelectedIdx = (state.cmdSelectedIdx + 1) % state.cmdFiltered.length;
+          renderCmdList(cmdInput.value);
+        } else if (e.key === 'ArrowUp') {
+          e.preventDefault();
+          state.cmdSelectedIdx = (state.cmdSelectedIdx - 1 + state.cmdFiltered.length) % state.cmdFiltered.length;
+          renderCmdList(cmdInput.value);
+        } else if (e.key === 'Enter') {
+          e.preventDefault();
+          executeCmd(state.cmdSelectedIdx);
+        }
+      });
+
+      window.addEventListener('keydown', (e) => {
+        if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          openCmdModal();
+        } else if (e.key === 'Escape') {
+          ['macroModal', 'noteModal', 'cvModal', 'cmdModal'].forEach(id => setModalOpen(id, false));
+        }
+      });
+
+      window.addEventListener('scroll', updateTelemetry, { passive: true });
+    });
+  </script>
+</body>
+</html>
