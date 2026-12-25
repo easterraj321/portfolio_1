@@ -288,6 +288,74 @@
       font-weight: 700;
     }
 
+    /* =========================================================================
+       NEO-BRUTALIST OPENING BOOT ANIMATION (AI + MS OFFICE + TECH MECHANISM)
+       ========================================================================= */
+    #bootIntroOverlay {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background-color: var(--bg);
+      background-image: radial-gradient(var(--dot-color) 1.35px, transparent 1.35px);
+      background-size: 22px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+      transition: transform 0.65s cubic-bezier(0.77, 0, 0.175, 1), opacity 0.45s ease;
+    }
+    #bootIntroOverlay.boot-exit {
+      transform: translateY(-100%);
+      opacity: 0;
+      pointer-events: none;
+    }
+    #bootIntroOverlay.boot-hidden {
+      display: none !important;
+    }
+    @keyframes spinCW {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCCW {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes drawStroke {
+      from { stroke-dashoffset: 320; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes tracePulse {
+      to { stroke-dashoffset: -32; }
+    }
+    @keyframes popBadge {
+      0% { opacity: 0; transform: scale(0.82) translateY(8px); }
+      100% { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .gear-cw {
+      transform-origin: center;
+      animation: spinCW 7s linear infinite;
+    }
+    .gear-ccw {
+      transform-origin: center;
+      animation: spinCCW 5.5s linear infinite;
+    }
+    .svg-draw {
+      stroke-dasharray: 320;
+      stroke-dashoffset: 320;
+      animation: drawStroke 1.05s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .circuit-pulse {
+      stroke-dasharray: 6 6;
+      animation: tracePulse 0.7s linear infinite;
+    }
+    .boot-badge-1 { animation: popBadge 0.4s 0.15s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .boot-badge-2 { animation: popBadge 0.4s 0.30s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .boot-badge-3 { animation: popBadge 0.4s 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .boot-badge-4 { animation: popBadge 0.4s 0.60s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    @media print {
+      #bootIntroOverlay { display: none !important; }
+    }
+
     #printCvSheet { display: none; }
     @media print {
       body > *:not(#printCvSheet) { display: none !important; }
@@ -315,6 +383,111 @@
   </style>
 </head>
 <body class="antialiased selection:bg-[#C8FF3D] selection:text-[#111111]">
+  <!-- OPENING BOOT ANIMATION OVERLAY (AI + MS OFFICE + TECH MECHANISM) -->
+  <div id="bootIntroOverlay" role="dialog" aria-label="Portfolio loading animation">
+    <div class="surface-card max-w-2xl w-full p-5 sm:p-8 relative overflow-hidden" style="box-shadow: var(--shadow-lg);">
+      <!-- Top Bar -->
+      <div class="flex items-center justify-between gap-3 pb-4 border-b-2 mb-6" style="border-color: var(--border);">
+        <div class="flex items-center gap-2 font-mono-tech text-[11px] font-extrabold">
+          <span class="px-2 py-0.5 bg-accent rounded">BOOT // 2026</span>
+          <span id="bootStageLabel" class="text-muted">INITIALIZING MECHANISM...</span>
+        </div>
+        <button id="skipIntroBtn" type="button" class="px-3 py-1 brutal-btn font-mono-tech text-[11px] font-extrabold" style="background: var(--bg-elev);">
+          Skip Intro →
+        </button>
+      </div>
+
+      <!-- Central SVG Tech Mechanism + AI & MS Office Outlines -->
+      <div class="relative py-2">
+        <svg viewBox="0 0 640 270" class="w-full h-auto max-h-[260px]" aria-hidden="true">
+          <!-- Animated Circuit Traces Connecting 4 Tools to Central Engine -->
+          <path d="M 145 64 L 220 64 L 265 112" fill="none" stroke="currentColor" stroke-width="2.5" class="circuit-pulse" />
+          <path d="M 495 64 L 420 64 L 375 112" fill="none" stroke="currentColor" stroke-width="2.5" class="circuit-pulse" />
+          <path d="M 145 206 L 220 206 L 265 158" fill="none" stroke="currentColor" stroke-width="2.5" class="circuit-pulse" />
+          <path d="M 495 206 L 420 206 L 375 158" fill="none" stroke="currentColor" stroke-width="2.5" class="circuit-pulse" />
+
+          <!-- Secondary Interlocking Tech Gear (Top-Right of Core) -->
+          <g transform="translate(384, 88)">
+            <g class="gear-ccw">
+              <circle cx="0" cy="0" r="20" fill="#FFD43B" stroke="#111111" stroke-width="2.5" />
+              <circle cx="0" cy="0" r="7" fill="#F4F1E8" stroke="#111111" stroke-width="2.5" />
+              <path d="M-4,-26 L4,-26 L5,-19 L-5,-19 Z M-4,19 L4,19 L5,26 L-5,26 Z M-26,-4 L-19,-5 L-19,5 L-26,4 Z M19,-5 L26,-4 L26,4 L19,5 Z M-18,-18 L-12,-22 L-8,-15 L-14,-11 Z M12,15 L18,18 L14,22 L8,15 Z M14,-22 L20,-16 L14,-11 L9,-16 Z M-20,16 L-14,22 L-9,16 L-14,11 Z" fill="#111111" />
+            </g>
+          </g>
+
+          <!-- Primary Mechanical Core Gear + ER Emblem -->
+          <g transform="translate(320, 135)">
+            <g class="gear-cw">
+              <circle cx="0" cy="0" r="46" fill="#C8FF3D" stroke="#111111" stroke-width="3" />
+              <path d="M-7,-55 L7,-55 L9,-44 L-9,-44 Z M-7,44 L7,44 L9,55 L-9,55 Z M-55,-7 L-44,-9 L-44,9 L-55,7 Z M44,-9 L55,-7 L55,7 L44,9 Z M-41,-35 L-31,-44 L-23,-34 L-33,-25 Z M23,34 L33,25 L41,35 L31,44 Z M31,-44 L41,-35 L33,-25 L23,-34 Z M-33,25 L-23,34 L-31,44 L-41,35 Z" fill="#111111" />
+            </g>
+            <rect x="-28" y="-28" width="56" height="56" rx="6" fill="#111111" stroke="#111111" stroke-width="2.5" />
+            <text x="0" y="7" text-anchor="middle" fill="#C8FF3D" font-family="JetBrains Mono, monospace" font-weight="800" font-size="22">ER</text>
+          </g>
+
+          <!-- NODE 1 (TOP-LEFT): MS EXCEL / VBA OUTLINE -->
+          <g class="boot-badge-1" transform="translate(18, 28)">
+            <rect x="4" y="4" width="128" height="72" rx="6" fill="#111111" />
+            <rect x="0" y="0" width="128" height="72" rx="6" fill="#C8FF3D" stroke="#111111" stroke-width="2.5" />
+            <!-- Spreadsheet + Macro Bolt Outline -->
+            <rect x="12" y="14" width="32" height="28" rx="3" fill="none" stroke="#111111" stroke-width="2.2" class="svg-draw" />
+            <line x1="12" y1="24" x2="44" y2="24" stroke="#111111" stroke-width="2" class="svg-draw" />
+            <line x1="25" y1="14" x2="25" y2="42" stroke="#111111" stroke-width="2" class="svg-draw" />
+            <path d="M54 14 L48 28 L55 28 L50 42 L64 24 L56 24 Z" fill="#111111" />
+            <text x="12" y="59" fill="#111111" font-family="JetBrains Mono, monospace" font-weight="800" font-size="10.5">MS EXCEL · VBA</text>
+          </g>
+
+          <!-- NODE 2 (TOP-RIGHT): AI & MS COPILOT OUTLINE -->
+          <g class="boot-badge-2" transform="translate(494, 28)">
+            <rect x="4" y="4" width="128" height="72" rx="6" fill="#111111" />
+            <rect x="0" y="0" width="128" height="72" rx="6" fill="#70E4FF" stroke="#111111" stroke-width="2.5" />
+            <!-- AI Spark + Neural Circuit Outline -->
+            <path d="M28 11 L32 23 L44 27 L32 31 L28 43 L24 31 L12 27 L24 23 Z" fill="none" stroke="#111111" stroke-width="2.3" stroke-linejoin="round" class="svg-draw" />
+            <circle cx="56" cy="20" r="4" fill="none" stroke="#111111" stroke-width="2.2" class="svg-draw" />
+            <circle cx="56" cy="36" r="4" fill="none" stroke="#111111" stroke-width="2.2" class="svg-draw" />
+            <line x1="44" y1="27" x2="52" y2="22" stroke="#111111" stroke-width="2" class="svg-draw" />
+            <line x1="44" y1="27" x2="52" y2="34" stroke="#111111" stroke-width="2" class="svg-draw" />
+            <text x="12" y="59" fill="#111111" font-family="JetBrains Mono, monospace" font-weight="800" font-size="10.5">AI · MS COPILOT</text>
+          </g>
+
+          <!-- NODE 3 (BOTTOM-LEFT): MS OUTLOOK AUTO-DRAFTS OUTLINE -->
+          <g class="boot-badge-3" transform="translate(18, 170)">
+            <rect x="4" y="4" width="128" height="72" rx="6" fill="#111111" />
+            <rect x="0" y="0" width="128" height="72" rx="6" fill="#FFD43B" stroke="#111111" stroke-width="2.5" />
+            <!-- Envelope + Routing Arrow Outline -->
+            <rect x="12" y="15" width="36" height="25" rx="3" fill="none" stroke="#111111" stroke-width="2.2" class="svg-draw" />
+            <path d="M12 17 L30 30 L48 17" fill="none" stroke="#111111" stroke-width="2.2" stroke-linejoin="round" class="svg-draw" />
+            <path d="M54 27 L66 27 M61 22 L66 27 L61 32" fill="none" stroke="#111111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="svg-draw" />
+            <text x="12" y="59" fill="#111111" font-family="JetBrains Mono, monospace" font-weight="800" font-size="10.5">OUTLOOK · FLOW</text>
+          </g>
+
+          <!-- NODE 4 (BOTTOM-RIGHT): HRIS CORE OUTLINE -->
+          <g class="boot-badge-4" transform="translate(494, 170)">
+            <rect x="4" y="4" width="128" height="72" rx="6" fill="#111111" />
+            <rect x="0" y="0" width="128" height="72" rx="6" fill="#FF8A5B" stroke="#111111" stroke-width="2.5" />
+            <!-- Stacked HRIS Database Outline -->
+            <ellipse cx="28" cy="18" rx="15" ry="5.5" fill="none" stroke="#111111" stroke-width="2.2" class="svg-draw" />
+            <path d="M13 18 L13 38 C13 41 43 41 43 38 L43 18" fill="none" stroke="#111111" stroke-width="2.2" class="svg-draw" />
+            <path d="M13 28 C13 31 43 31 43 28" fill="none" stroke="#111111" stroke-width="2" class="svg-draw" />
+            <rect x="52" y="18" width="12" height="12" rx="2" fill="none" stroke="#111111" stroke-width="2.2" class="svg-draw" />
+            <text x="12" y="59" fill="#111111" font-family="JetBrains Mono, monospace" font-weight="800" font-size="10.5">HRIS · ENGINE</text>
+          </g>
+        </svg>
+      </div>
+
+      <!-- Boot Progress Bar + Dynamic Status Readout -->
+      <div class="mt-4 pt-4 border-t-2" style="border-color: var(--border);">
+        <div class="flex items-center justify-between text-xs font-mono-tech font-extrabold mb-2">
+          <span id="bootConsoleLine">Loading Excel VBA + MS Copilot + HRIS modules...</span>
+          <span id="bootPercent" class="px-2 py-0.5 bg-yellow-nb rounded">00%</span>
+        </div>
+        <div class="w-full h-3.5 border-2 rounded overflow-hidden" style="border-color: var(--border); background: var(--bg);">
+          <div id="bootProgressFill" class="h-full bg-[#C8FF3D] transition-all duration-100" style="width: 0%; border-right: 2px solid #111111;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
 
   <!-- Top Scroll Progress Bar -->
   <div class="fixed top-0 left-0 right-0 h-[5px] z-50 bg-transparent pointer-events-none">
@@ -1033,6 +1206,9 @@
         <button id="toggleMotionBtn" type="button" class="inline-flex items-center gap-1.5 text-neutral-300 hover:text-[#C8FF3D] font-bold">
           <span id="motionDot" class="w-2 h-2 rounded-full bg-[#C8FF3D]"></span>
           <span id="motionLabel">Signal: Live — Pause animations</span>
+        </button>
+        <button id="replayIntroBtn" type="button" class="inline-flex items-center gap-1.5 text-neutral-300 hover:text-[#FFD43B] font-bold">
+          <span>↺ Replay Intro</span>
         </button>
       </div>
       <div class="flex flex-wrap items-center gap-4 font-bold">
@@ -2172,6 +2348,7 @@ English, Hindi, Tamil, Marathi`;
       { label: 'Jump to 04 · Field Notes', group: 'Navigate', action: () => { location.hash = '#notes'; } },
       { label: 'Jump to 05 · Contact & WhatsApp Composer', group: 'Navigate', action: () => { location.hash = '#contact'; } },
       { label: 'Run Live Hero Pipeline Simulation', group: 'Action', action: () => { location.hash = '#top'; runPipelineSimulation(); } },
+      { label: 'Replay Opening Boot Animation', group: 'Action', action: () => playBootIntro() },
       { label: 'Open ATS Resume Preview (DOC / PDF)', group: 'Action', action: () => openCvModal() },
       { label: 'Download Easter_Raj_Resume_2026.doc', group: 'Action', action: () => downloadDocResume() },
       { label: 'Copy Email (easterraj321@gmail.com)', group: 'Action', action: () => copyText('easterraj321@gmail.com', 'Email copied!') },
@@ -2249,6 +2426,70 @@ English, Hindi, Tamil, Marathi`;
       });
     }
 
+    let bootIntervalId = null;
+    let bootTimeoutId = null;
+
+    function dismissBootIntro() {
+      clearInterval(bootIntervalId);
+      clearTimeout(bootTimeoutId);
+      const overlay = document.getElementById('bootIntroOverlay');
+      if (!overlay) return;
+      overlay.classList.add('boot-exit');
+      document.body.classList.remove('overflow-hidden');
+      setTimeout(() => {
+        overlay.classList.add('boot-hidden');
+      }, 650);
+    }
+
+    function playBootIntro() {
+      clearInterval(bootIntervalId);
+      clearTimeout(bootTimeoutId);
+      const overlay = document.getElementById('bootIntroOverlay');
+      const fill = document.getElementById('bootProgressFill');
+      const pctEl = document.getElementById('bootPercent');
+      const stageEl = document.getElementById('bootStageLabel');
+      const lineEl = document.getElementById('bootConsoleLine');
+      if (!overlay) return;
+
+      overlay.classList.remove('boot-hidden', 'boot-exit');
+      document.body.classList.add('overflow-hidden');
+
+      const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduced) {
+        fill.style.width = '100%';
+        pctEl.textContent = '100%';
+        stageEl.textContent = 'READY';
+        lineEl.textContent = 'EASTER RAJ // OPERATIONS. IN MOTION.';
+        bootTimeoutId = setTimeout(dismissBootIntro, 600);
+        return;
+      }
+
+      let pct = 0;
+      fill.style.width = '0%';
+      pctEl.textContent = '00%';
+      stageEl.textContent = 'MOUNTING TOOLS...';
+      lineEl.textContent = 'Drawing MS Excel VBA, AI Copilot, Outlook & HRIS outlines...';
+
+      bootIntervalId = setInterval(() => {
+        pct = Math.min(100, pct + 4);
+        fill.style.width = `${pct}%`;
+        pctEl.textContent = `${String(pct).padStart(2, '0')}%`;
+
+        if (pct >= 32 && pct < 68) {
+          stageEl.textContent = 'SYNCING 7 MACROS...';
+          lineEl.textContent = 'Linking VBA + MS Copilot Engine → 96% cycle-time compression...';
+        } else if (pct >= 68 && pct < 100) {
+          stageEl.textContent = 'VERIFYING HRIS...';
+          lineEl.textContent = 'Darwinbox & Oracle PeopleSoft verified · Zero audit discrepancies.';
+        } else if (pct >= 100) {
+          clearInterval(bootIntervalId);
+          stageEl.textContent = 'SYSTEM READY';
+          lineEl.textContent = 'EASTER RAJ // OPERATIONS. IN MOTION.';
+          bootTimeoutId = setTimeout(dismissBootIntro, 520);
+        }
+      }, 85);
+    }
+
     window.addEventListener('DOMContentLoaded', () => {
       try {
         const savedTheme = localStorage.getItem('er_nb_theme');
@@ -2267,6 +2508,9 @@ English, Hindi, Tamil, Marathi`;
       document.getElementById('printCvSheet').innerHTML = buildAtsResumeHtml();
       updateTelemetry();
       if (window.lucide) lucide.createIcons();
+      document.getElementById('skipIntroBtn').addEventListener('click', dismissBootIntro);
+      document.getElementById('replayIntroBtn').addEventListener('click', playBootIntro);
+      playBootIntro();
 
       document.querySelectorAll('.pipeline-node').forEach(btn => {
         btn.addEventListener('click', () => selectPipelineNode(btn.dataset.node));
@@ -2392,6 +2636,7 @@ English, Hindi, Tamil, Marathi`;
           e.preventDefault();
           openCmdModal();
         } else if (e.key === 'Escape') {
+          dismissBootIntro();
           ['macroModal', 'noteModal', 'cvModal', 'cmdModal'].forEach(id => setModalOpen(id, false));
         }
       });
